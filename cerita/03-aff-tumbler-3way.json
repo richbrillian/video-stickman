@@ -1,0 +1,26 @@
+{
+  "judul": "Affiliate Tumbler Stainless 3 Way 900ml",
+  "judul_layar": "Bawa minum kemana-mana, kok ribet ya?",
+  "suara": "id-ID-GadisNeural",
+  "musik": "ceria",
+  "produk_foto": "cerita/03-aff-tumbler-3way/produk.jpg",
+  "produk_label": "TUMBLER",
+  "tokoh": {
+    "Andi": {"jenis": "laki", "baju": "biru"},
+    "Mira": {"jenis": "perempuan", "baju": "merah muda", "rambut": "coklat"}
+  },
+  "adegan": [
+    {"teks": "Andi mau berangkat kerja, tapi botol minumnya kepanasan lagi. Duh, haus banget!", "latar": "kota", "tata": "penuh", "min": 5,
+     "tokoh": [{"nama": "Andi", "aksi": "panik", "posisi": "kiri"}, {"nama": "Mira", "aksi": "kaget", "posisi": "kanan"}]},
+    {"teks": "Nih, tumbler stainless sembilan ratus mili. Ada tiga pilihan tutup, bisa juga pakai handle!", "latar": "kota", "tata": "atas_produk", "min": 5,
+     "harga": "Rp40.986",
+     "tokoh": [{"nama": "Andi", "aksi": "kaget", "posisi": "kiri"}, {"nama": "Mira", "aksi": "memberi", "posisi": "kanan", "bawa": "produk", "bicara": true}]},
+    {"teks": "Gampang dibawa, nggak ribet di motor. Tinggal genggam pakai handle!", "latar": "kota", "tata": "goyang", "min": 5,
+     "tokoh": [{"nama": "Andi", "aksi": "minum", "posisi": "kiri", "bawa": "produk", "bicara": true}, {"nama": "Mira", "aksi": "tertawa", "posisi": "kanan"}]},
+    {"teks": "Buat pekerja sampai pelajar, udah terjual sepuluh ribu lebih, rating empat koma tujuh!", "latar": "senja", "tata": "goyang", "min": 5,
+     "chat": [{"dari": "kiri", "teks": "Ada yang mana?", "centang": false}, {"dari": "kanan", "teks": "Terjual 10RB+", "centang": false}],
+     "tokoh": [{"nama": "Andi", "aksi": "joget", "posisi": "kiri"}, {"nama": "Mira", "aksi": "joget", "posisi": "kanan"}]},
+    {"teks": "Klik keranjang kuning sekarang. Kamu biasa bawa minum pakai botol apa?", "latar": "senja", "tata": "goyang", "efek": "panah", "min": 5,
+     "tokoh": [{"nama": "Andi", "aksi": "melambai", "posisi": "kiri", "bicara": true}, {"nama": "Mira", "aksi": "melambai", "posisi": "kanan"}]}
+  ]
+}
