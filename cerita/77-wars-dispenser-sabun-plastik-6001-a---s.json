@@ -1,0 +1,130 @@
+{
+  "judul": "Affiliate Dispenser Sabun Plastik WARS 350ml",
+  "judul_layar": "Sabun tumpah terus di wastafel?",
+  "suara": "id-ID-GadisNeural",
+  "musik": "ceria",
+  "produk_foto": "cerita/77-wars-dispenser-sabun-plastik-6001-a---s/produk.jpg",
+  "produk_label": "DISPENSER",
+  "tokoh": {
+    "Andi": {
+      "jenis": "laki",
+      "baju": "biru"
+    },
+    "Mira": {
+      "jenis": "perempuan",
+      "baju": "merah muda",
+      "rambut": "coklat"
+    }
+  },
+  "adegan": [
+    {
+      "teks": "Andi mau cuci tangan, eh sabunnya tumpah semua di wastafel. Duh, lengket!",
+      "latar": "kafe",
+      "tata": "penuh",
+      "min": 5,
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "panik",
+          "posisi": "kiri"
+        },
+        {
+          "nama": "Mira",
+          "aksi": "kaget",
+          "posisi": "kanan"
+        }
+      ]
+    },
+    {
+      "teks": "Nih, dispenser sabun plastik, isinya tiga ratus lima puluh mili. Cuma tiga puluh delapan ribu!",
+      "latar": "kafe",
+      "tata": "atas_produk",
+      "min": 5,
+      "harga": "Rp38.975",
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "kaget",
+          "posisi": "kiri"
+        },
+        {
+          "nama": "Mira",
+          "aksi": "memberi",
+          "posisi": "kanan",
+          "bawa": "produk",
+          "bicara": true
+        }
+      ]
+    },
+    {
+      "teks": "Ditaruh di wastafel, tinggal tekan, sabunnya langsung keluar. Rapi!",
+      "latar": "kafe",
+      "tata": "goyang",
+      "min": 5,
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "joget",
+          "posisi": "kiri",
+          "bawa": "produk",
+          "bicara": true
+        },
+        {
+          "nama": "Mira",
+          "aksi": "tertawa",
+          "posisi": "kanan"
+        }
+      ]
+    },
+    {
+      "teks": "Udah terjual sepuluh ribu lebih, rating empat koma tujuh!",
+      "latar": "senja",
+      "tata": "goyang",
+      "min": 5,
+      "chat": [
+        {
+          "dari": "kiri",
+          "teks": "Terjual 10RB+",
+          "centang": false
+        },
+        {
+          "dari": "kanan",
+          "teks": "Rating 4,7",
+          "centang": false
+        }
+      ],
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "joget",
+          "posisi": "kiri"
+        },
+        {
+          "nama": "Mira",
+          "aksi": "joget",
+          "posisi": "kanan"
+        }
+      ]
+    },
+    {
+      "teks": "Klik keranjang kuning sekarang. Di rumah kamu pakai dispenser sabun juga?",
+      "latar": "senja",
+      "tata": "goyang",
+      "efek": "panah",
+      "min": 5,
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "melambai",
+          "posisi": "kiri",
+          "bicara": true
+        },
+        {
+          "nama": "Mira",
+          "aksi": "melambai",
+          "posisi": "kanan"
+        }
+      ]
+    }
+  ]
+}
