@@ -1,0 +1,26 @@
+{
+  "judul": "Affiliate Gantungan Handuk Tempel Dinding Anti Karat",
+  "judul_layar": "Handuk numpuk, kamar jadi sempit?",
+  "suara": "id-ID-GadisNeural",
+  "musik": "ceria",
+  "produk_foto": "cerita/80-gantungan-handuk-susun-3-rak-sajadah-sar/produk.jpg",
+  "produk_label": "GANTUNGAN",
+  "tokoh": {
+    "Andi": {"jenis": "laki", "baju": "biru"},
+    "Mira": {"jenis": "perempuan", "baju": "merah muda", "rambut": "coklat"}
+  },
+  "adegan": [
+    {"teks": "Handuk basah numpuk di kursi, kamar jadi sempit banget. Mau ditaruh di mana lagi?", "latar": "kota", "tata": "penuh", "min": 5,
+     "tokoh": [{"nama": "Andi", "aksi": "panik", "posisi": "kiri"}, {"nama": "Mira", "aksi": "kaget", "posisi": "kanan"}]},
+    {"teks": "Nih, gantungan handuk susun. Tinggal tempel di dinding, besi anti karat. Harganya empat puluh empat ribu dua ratus!", "latar": "kota", "tata": "atas_produk", "min": 5,
+     "harga": "Rp44.200",
+     "tokoh": [{"nama": "Andi", "aksi": "kaget", "posisi": "kiri"}, {"nama": "Mira", "aksi": "memberi", "posisi": "kanan", "bawa": "produk", "bicara": true}]},
+    {"teks": "Handuk langsung rapi, nggak numpuk lagi. Kamar mandi juga jadi kelihatan lega.", "latar": "kota", "tata": "goyang", "min": 5,
+     "tokoh": [{"nama": "Andi", "aksi": "joget", "posisi": "kiri", "bawa": "produk", "bicara": true}, {"nama": "Mira", "aksi": "tertawa", "posisi": "kanan"}]},
+    {"teks": "Udah terjual sepuluh ribu lebih, rating empat koma sembilan!", "latar": "senja", "tata": "goyang", "min": 5,
+     "chat": [{"dari": "kiri", "teks": "Terjual 10RB+", "centang": false}, {"dari": "kanan", "teks": "Rating 4,9", "centang": false}],
+     "tokoh": [{"nama": "Andi", "aksi": "joget", "posisi": "kiri"}, {"nama": "Mira", "aksi": "joget", "posisi": "kanan"}]},
+    {"teks": "Klik keranjang kuning sekarang. Handuk di rumah biasa kamu taruh di mana?", "latar": "senja", "tata": "goyang", "efek": "panah", "min": 5,
+     "tokoh": [{"nama": "Andi", "aksi": "melambai", "posisi": "kiri", "bicara": true}, {"nama": "Mira", "aksi": "melambai", "posisi": "kanan"}]}
+  ]
+}
