@@ -1,0 +1,130 @@
+{
+  "judul": "Affiliate Senter Kepala 35W Anti Air",
+  "judul_layar": "Jalan malam gelap, hp mati?",
+  "suara": "id-ID-GadisNeural",
+  "musik": "ceria",
+  "produk_foto": "cerita/78-senter-kepala-35w--head-lamp--terang-ant/produk.jpg",
+  "produk_label": "SENTER",
+  "tokoh": {
+    "Andi": {
+      "jenis": "laki",
+      "baju": "biru"
+    },
+    "Mira": {
+      "jenis": "perempuan",
+      "baju": "merah muda",
+      "rambut": "coklat"
+    }
+  },
+  "adegan": [
+    {
+      "teks": "Andi pulang malam, jalanan gelap, senter di hp mati. Mau pulang gimana?",
+      "latar": "malam",
+      "tata": "penuh",
+      "min": 5,
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "panik",
+          "posisi": "kiri"
+        },
+        {
+          "nama": "Mira",
+          "aksi": "kaget",
+          "posisi": "kanan"
+        }
+      ]
+    },
+    {
+      "teks": "Nih, senter kepala tiga puluh lima watt. Terang, harganya dua puluh delapan ribu lima ratus!",
+      "latar": "malam",
+      "tata": "atas_produk",
+      "min": 5,
+      "harga": "Rp28.500",
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "kaget",
+          "posisi": "kiri"
+        },
+        {
+          "nama": "Mira",
+          "aksi": "memberi",
+          "posisi": "kanan",
+          "bawa": "produk",
+          "bicara": true
+        }
+      ]
+    },
+    {
+      "teks": "Dipakai di kepala, tangan bebas. Kena hujan juga masih nyala, tahan air.",
+      "latar": "hujan",
+      "tata": "goyang",
+      "min": 5,
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "joget",
+          "posisi": "kiri",
+          "bawa": "produk",
+          "bicara": true
+        },
+        {
+          "nama": "Mira",
+          "aksi": "tertawa",
+          "posisi": "kanan"
+        }
+      ]
+    },
+    {
+      "teks": "Udah terjual sepuluh ribu lebih, rating empat koma tujuh!",
+      "latar": "malam",
+      "tata": "goyang",
+      "min": 5,
+      "chat": [
+        {
+          "dari": "kiri",
+          "teks": "Terjual 10RB+",
+          "centang": false
+        },
+        {
+          "dari": "kanan",
+          "teks": "Rating 4,7",
+          "centang": false
+        }
+      ],
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "joget",
+          "posisi": "kiri"
+        },
+        {
+          "nama": "Mira",
+          "aksi": "joget",
+          "posisi": "kanan"
+        }
+      ]
+    },
+    {
+      "teks": "Klik keranjang kuning sekarang. Kamu pernah kehabisan lampu pas jalan malam?",
+      "latar": "senja",
+      "tata": "goyang",
+      "efek": "panah",
+      "min": 5,
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "melambai",
+          "posisi": "kiri",
+          "bicara": true
+        },
+        {
+          "nama": "Mira",
+          "aksi": "melambai",
+          "posisi": "kanan"
+        }
+      ]
+    }
+  ]
+}
