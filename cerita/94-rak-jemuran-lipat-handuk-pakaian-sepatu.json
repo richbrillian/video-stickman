@@ -1,0 +1,130 @@
+{
+  "judul": "Affiliate Rak Jemuran Lipat Stainless Anti Karat",
+  "judul_layar": "Jemuran numpuk, halaman sempit?",
+  "suara": "id-ID-GadisNeural",
+  "musik": "ceria",
+  "produk_foto": "cerita/94-rak-jemuran-lipat-handuk-pakaian-sepatu/produk.jpg",
+  "produk_label": "RAK LIPAT",
+  "tokoh": {
+    "Andi": {
+      "jenis": "laki",
+      "baju": "biru"
+    },
+    "Mira": {
+      "jenis": "perempuan",
+      "baju": "merah muda",
+      "rambut": "coklat"
+    }
+  },
+  "adegan": [
+    {
+      "teks": "Cucian numpuk, jemuran penuh, sampai baju bertumpuk di kamar. Mau dijemur di mana lagi?",
+      "latar": "kota",
+      "tata": "penuh",
+      "min": 5,
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "panik",
+          "posisi": "kiri"
+        },
+        {
+          "nama": "Mira",
+          "aksi": "kaget",
+          "posisi": "kanan"
+        }
+      ]
+    },
+    {
+      "teks": "Nih, rak jemuran lipat stainless. Bisa buat handuk, pakaian, sampai sepatu. Harganya tujuh puluh lima ribu lima ratus tujuh puluh satu!",
+      "latar": "kota",
+      "tata": "atas_produk",
+      "min": 5,
+      "harga": "Rp75.571",
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "kaget",
+          "posisi": "kiri"
+        },
+        {
+          "nama": "Mira",
+          "aksi": "memberi",
+          "posisi": "kanan",
+          "bawa": "produk",
+          "bicara": true
+        }
+      ]
+    },
+    {
+      "teks": "Tinggal dibuka, langsung jadi rak jemuran. Kalau sudah selesai, dilipat lagi biar nggak makan tempat.",
+      "latar": "kota",
+      "tata": "goyang",
+      "min": 5,
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "joget",
+          "posisi": "kiri",
+          "bawa": "produk",
+          "bicara": true
+        },
+        {
+          "nama": "Mira",
+          "aksi": "tertawa",
+          "posisi": "kanan"
+        }
+      ]
+    },
+    {
+      "teks": "Bahannya stainless anti karat, aman ditaruh di luar. Udah terjual sepuluh ribu lebih, rating empat koma delapan!",
+      "latar": "senja",
+      "tata": "goyang",
+      "min": 5,
+      "chat": [
+        {
+          "dari": "kiri",
+          "teks": "Terjual 10RB+",
+          "centang": false
+        },
+        {
+          "dari": "kanan",
+          "teks": "Rating 4,8",
+          "centang": false
+        }
+      ],
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "joget",
+          "posisi": "kiri"
+        },
+        {
+          "nama": "Mira",
+          "aksi": "joget",
+          "posisi": "kanan"
+        }
+      ]
+    },
+    {
+      "teks": "Klik link di bio, cari kode sembilan empat. Di rumah kamu biasa jemur baju di mana?",
+      "latar": "senja",
+      "tata": "goyang",
+      "efek": "panah",
+      "min": 5,
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "melambai",
+          "posisi": "kiri",
+          "bicara": true
+        },
+        {
+          "nama": "Mira",
+          "aksi": "melambai",
+          "posisi": "kanan"
+        }
+      ]
+    }
+  ]
+}
