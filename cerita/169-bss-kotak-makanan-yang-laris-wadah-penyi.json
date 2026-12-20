@@ -1,0 +1,131 @@
+{
+  "judul": "Kotak Makanan 4 Ruang untuk Kulkas dan Bumbu 1 Set",
+  "judul_layar": "Kulkas penuh dan bumbu berantakan?",
+  "suara": "id-ID-GadisNeural",
+  "musik": "ceria",
+  "produk_folder": "cerita/169-bss-kotak-makanan-yang-laris-wadah-penyi",
+  "produk_foto": "cerita/169-bss-kotak-makanan-yang-laris-wadah-penyi/produk.jpg",
+  "produk_label": "KOTAK MAKANAN",
+  "tokoh": {
+    "Andi": {
+      "jenis": "laki",
+      "baju": "biru"
+    },
+    "Mira": {
+      "jenis": "perempuan",
+      "baju": "merah muda",
+      "rambut": "coklat"
+    }
+  },
+  "adegan": [
+    {
+      "teks": "Kulkas penuh, bumbu dapur campur jadi satu. Mau ambil satu wadah aja harus bongkar semua.",
+      "latar": "dapur",
+      "tata": "penuh",
+      "min": 5,
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "panik",
+          "posisi": "kiri"
+        },
+        {
+          "nama": "Mira",
+          "aksi": "kaget",
+          "posisi": "kanan"
+        }
+      ]
+    },
+    {
+      "teks": "Nih, kotak makanan satu set empat ruang penyimpanan. Pas buat kulkas dan bumbu dapur. Harganya lima puluh empat ribu dua ratus enam puluh delapan rupiah!",
+      "latar": "dapur",
+      "tata": "atas_produk",
+      "min": 5,
+      "harga": "Rp54.268",
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "kaget",
+          "posisi": "kiri"
+        },
+        {
+          "nama": "Mira",
+          "aksi": "memberi",
+          "posisi": "kanan",
+          "bawa": "produk",
+          "bicara": true
+        }
+      ]
+    },
+    {
+      "teks": "Satu set isi empat ruang, jadi makanan dan bumbu punya tempat sendiri. Kulkas rapi dan gampang diambil.",
+      "latar": "dapur",
+      "tata": "goyang",
+      "min": 5,
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "joget",
+          "posisi": "kiri",
+          "bawa": "produk",
+          "bicara": true
+        },
+        {
+          "nama": "Mira",
+          "aksi": "tertawa",
+          "posisi": "kanan"
+        }
+      ]
+    },
+    {
+      "teks": "Udah terjual lima ribu lebih, ratingnya empat koma sembilan. Banyak yang pakai di rumah.",
+      "latar": "senja",
+      "tata": "goyang",
+      "min": 5,
+      "chat": [
+        {
+          "dari": "kiri",
+          "teks": "Terjual 5RB+",
+          "centang": false
+        },
+        {
+          "dari": "kanan",
+          "teks": "Rating 4,9",
+          "centang": false
+        }
+      ],
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "joget",
+          "posisi": "kiri"
+        },
+        {
+          "nama": "Mira",
+          "aksi": "joget",
+          "posisi": "kanan"
+        }
+      ]
+    },
+    {
+      "teks": "Klik link di bio, cari kode seratus enam puluh sembilan. Di rumah kamu bumbu dapurnya disimpan di mana?",
+      "latar": "senja",
+      "tata": "goyang",
+      "efek": "panah",
+      "min": 5,
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "melambai",
+          "posisi": "kiri",
+          "bicara": true
+        },
+        {
+          "nama": "Mira",
+          "aksi": "melambai",
+          "posisi": "kanan"
+        }
+      ]
+    }
+  ]
+}
