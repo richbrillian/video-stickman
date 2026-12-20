@@ -1,0 +1,131 @@
+{
+  "judul": "Rak Sabun Stainless SUS304 Tempel Dinding Kamar Mandi",
+  "judul_layar": "Sabun berantakan di kamar mandi?",
+  "suara": "id-ID-GadisNeural",
+  "musik": "ceria",
+  "produk_folder": "cerita/146-sus304-rak-sabun-dinding-kamar-mandi--ra",
+  "produk_foto": "cerita/146-sus304-rak-sabun-dinding-kamar-mandi--ra/produk.jpg",
+  "produk_label": "RAK SABUN",
+  "tokoh": {
+    "Andi": {
+      "jenis": "laki",
+      "baju": "biru"
+    },
+    "Mira": {
+      "jenis": "perempuan",
+      "baju": "merah muda",
+      "rambut": "coklat"
+    }
+  },
+  "adegan": [
+    {
+      "teks": "Botol sabun dan bumbu dapur numpuk di meja. Mejanya penuh, mau ambil sabun aja susah.",
+      "latar": "dapur",
+      "tata": "penuh",
+      "min": 5,
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "panik",
+          "posisi": "kiri"
+        },
+        {
+          "nama": "Mira",
+          "aksi": "kaget",
+          "posisi": "kanan"
+        }
+      ]
+    },
+    {
+      "teks": "Nih, rak sabun stainless SUS304. Bisa dipasang di dinding kamar mandi atau dapur. Harganya tiga puluh sembilan ribu delapan ratus rupiah!",
+      "latar": "dapur",
+      "tata": "atas_produk",
+      "min": 5,
+      "harga": "Rp39.800",
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "kaget",
+          "posisi": "kiri"
+        },
+        {
+          "nama": "Mira",
+          "aksi": "memberi",
+          "posisi": "kanan",
+          "bawa": "produk",
+          "bicara": true
+        }
+      ]
+    },
+    {
+      "teks": "Muat sabun, handuk, sampai bumbu dapur. Meja jadi lega dan barangnya gampang dijangkau.",
+      "latar": "dapur",
+      "tata": "goyang",
+      "min": 5,
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "joget",
+          "posisi": "kiri",
+          "bawa": "produk",
+          "bicara": true
+        },
+        {
+          "nama": "Mira",
+          "aksi": "tertawa",
+          "posisi": "kanan"
+        }
+      ]
+    },
+    {
+      "teks": "Udah terjual sepuluh ribu lebih, ratingnya empat koma delapan. Banyak yang pakai di rumah.",
+      "latar": "senja",
+      "tata": "goyang",
+      "min": 5,
+      "chat": [
+        {
+          "dari": "kiri",
+          "teks": "Terjual 10RB+",
+          "centang": false
+        },
+        {
+          "dari": "kanan",
+          "teks": "Rating 4,8",
+          "centang": false
+        }
+      ],
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "joget",
+          "posisi": "kiri"
+        },
+        {
+          "nama": "Mira",
+          "aksi": "joget",
+          "posisi": "kanan"
+        }
+      ]
+    },
+    {
+      "teks": "Klik link di bio, cari kode seratus empat puluh enam. Di rumah kamu rak sabunnya di mana?",
+      "latar": "senja",
+      "tata": "goyang",
+      "efek": "panah",
+      "min": 5,
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "melambai",
+          "posisi": "kiri",
+          "bicara": true
+        },
+        {
+          "nama": "Mira",
+          "aksi": "melambai",
+          "posisi": "kanan"
+        }
+      ]
+    }
+  ]
+}
