@@ -1,0 +1,71 @@
+{
+  "judul": "Lunch Bag Waterproof Tas Bekal Makanan Resleting",
+  "judul_layar": "Bekal tumpah di dalam tas?",
+  "suara": "id-ID-GadisNeural",
+  "musik": "ceria",
+  "produk_folder": "cerita/141-cocooo--lunch---cooler-bag-tas-bekal-mak",
+  "produk_foto": "cerita/141-cocooo--lunch---cooler-bag-tas-bekal-mak/produk.jpg",
+  "produk_label": "LUNCH BAG",
+  "tokoh": {
+    "Andi": {"jenis": "laki", "baju": "biru"},
+    "Mira": {"jenis": "perempuan", "baju": "merah muda", "rambut": "coklat"}
+  },
+  "adegan": [
+    {
+      "teks": "Bekal makan siang dibawa naik motor, kotaknya tumpah dan tas jadi basah.",
+      "latar": "kota",
+      "tata": "penuh",
+      "min": 5,
+      "tokoh": [
+        {"nama": "Andi", "aksi": "panik", "posisi": "kiri"},
+        {"nama": "Mira", "aksi": "kaget", "posisi": "kanan"}
+      ]
+    },
+    {
+      "teks": "Nih, lunch bag resleting polos yang tahan air. Harganya dua belas ribu sembilan ratus sembilan puluh sembilan rupiah!",
+      "latar": "kota",
+      "tata": "atas_produk",
+      "min": 5,
+      "harga": "Rp12.999",
+      "tokoh": [
+        {"nama": "Andi", "aksi": "kaget", "posisi": "kiri"},
+        {"nama": "Mira", "aksi": "memberi", "posisi": "kanan", "bawa": "produk", "bicara": true}
+      ]
+    },
+    {
+      "teks": "Bahan tahan air dan ada resletingnya, bekal aman nggak ikut basah di dalam tas.",
+      "latar": "kota",
+      "tata": "goyang",
+      "min": 5,
+      "tokoh": [
+        {"nama": "Andi", "aksi": "joget", "posisi": "kiri", "bawa": "produk", "bicara": true},
+        {"nama": "Mira", "aksi": "tertawa", "posisi": "kanan"}
+      ]
+    },
+    {
+      "teks": "Udah terjual sembilan ribu lebih, ratingnya empat koma delapan. Banyak yang pakai buat bekal.",
+      "latar": "senja",
+      "tata": "goyang",
+      "min": 5,
+      "chat": [
+        {"dari": "kiri", "teks": "Terjual 9RB+", "centang": false},
+        {"dari": "kanan", "teks": "Rating 4,8", "centang": false}
+      ],
+      "tokoh": [
+        {"nama": "Andi", "aksi": "joget", "posisi": "kiri"},
+        {"nama": "Mira", "aksi": "joget", "posisi": "kanan"}
+      ]
+    },
+    {
+      "teks": "Klik link di bio, cari kode seratus empat puluh satu. Kamu biasa bawa bekal pakai tas apa?",
+      "latar": "senja",
+      "tata": "goyang",
+      "efek": "panah",
+      "min": 5,
+      "tokoh": [
+        {"nama": "Andi", "aksi": "melambai", "posisi": "kiri", "bicara": true},
+        {"nama": "Mira", "aksi": "melambai", "posisi": "kanan"}
+      ]
+    }
+  ]
+}
