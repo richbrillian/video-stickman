@@ -1,0 +1,71 @@
+{
+  "judul": "Tas Bekal 2 Lapis Aluminium Foil untuk Makan Siang",
+  "judul_layar": "Bekal campur di dalam tas?",
+  "suara": "id-ID-GadisNeural",
+  "musik": "ceria",
+  "produk_folder": "cerita/134-tas-bekal-bahan-2-lapis---tas-bekal-temp",
+  "produk_foto": "cerita/134-tas-bekal-bahan-2-lapis---tas-bekal-temp/produk.jpg",
+  "produk_label": "TAS BEKAL",
+  "tokoh": {
+    "Andi": {"jenis": "laki", "baju": "biru"},
+    "Mira": {"jenis": "perempuan", "baju": "merah muda", "rambut": "coklat"}
+  },
+  "adegan": [
+    {
+      "teks": "Bekal makan siang dibawa ke kantor, lauknya campur dan tas jadi kotor.",
+      "latar": "kafe",
+      "tata": "penuh",
+      "min": 5,
+      "tokoh": [
+        {"nama": "Andi", "aksi": "panik", "posisi": "kiri"},
+        {"nama": "Mira", "aksi": "kaget", "posisi": "kanan"}
+      ]
+    },
+    {
+      "teks": "Nih, tas bekal dua lapis bahan aluminium foil buat makan siang. Harganya enam belas ribu lima ratus rupiah!",
+      "latar": "kafe",
+      "tata": "atas_produk",
+      "min": 5,
+      "harga": "Rp16.500",
+      "tokoh": [
+        {"nama": "Andi", "aksi": "kaget", "posisi": "kiri"},
+        {"nama": "Mira", "aksi": "memberi", "posisi": "kanan", "bawa": "produk", "bicara": true}
+      ]
+    },
+    {
+      "teks": "Dua lapis aluminium foil, jadi bekal makan siang punya tempat sendiri di dalam tas.",
+      "latar": "kafe",
+      "tata": "goyang",
+      "min": 5,
+      "tokoh": [
+        {"nama": "Andi", "aksi": "joget", "posisi": "kiri", "bawa": "produk", "bicara": true},
+        {"nama": "Mira", "aksi": "tertawa", "posisi": "kanan"}
+      ]
+    },
+    {
+      "teks": "Udah terjual enam ribu lebih, ratingnya empat koma delapan.",
+      "latar": "senja",
+      "tata": "goyang",
+      "min": 5,
+      "chat": [
+        {"dari": "kiri", "teks": "Terjual 6RB+", "centang": false},
+        {"dari": "kanan", "teks": "Rating 4,8", "centang": false}
+      ],
+      "tokoh": [
+        {"nama": "Andi", "aksi": "joget", "posisi": "kiri"},
+        {"nama": "Mira", "aksi": "joget", "posisi": "kanan"}
+      ]
+    },
+    {
+      "teks": "Klik link di bio, cari kode seratus tiga puluh empat. Kamu biasa bawa bekal apa ke kantor?",
+      "latar": "senja",
+      "tata": "goyang",
+      "efek": "panah",
+      "min": 5,
+      "tokoh": [
+        {"nama": "Andi", "aksi": "melambai", "posisi": "kiri", "bicara": true},
+        {"nama": "Mira", "aksi": "melambai", "posisi": "kanan"}
+      ]
+    }
+  ]
+}
