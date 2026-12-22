@@ -1,0 +1,131 @@
+{
+  "judul": "Sprei Hotel Micro Tencel Tinggi 40 cm",
+  "judul_layar": "Kamar berantakan gara-gara sprei?",
+  "suara": "id-ID-GadisNeural",
+  "musik": "ceria",
+  "produk_folder": "cerita/132-sprei-hotel-micro-tencel-tinggi-40-cm",
+  "produk_foto": "cerita/132-sprei-hotel-micro-tencel-tinggi-40-cm/produk.jpg",
+  "produk_label": "SPREI HOTEL",
+  "tokoh": {
+    "Andi": {
+      "jenis": "laki",
+      "baju": "biru"
+    },
+    "Mira": {
+      "jenis": "perempuan",
+      "baju": "merah muda",
+      "rambut": "coklat"
+    }
+  },
+  "adegan": [
+    {
+      "teks": "Sprei lama kusut dan gampang lepas. Kamar jadi kelihatan berantakan.",
+      "latar": "kamar",
+      "tata": "penuh",
+      "min": 5,
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "panik",
+          "posisi": "kiri"
+        },
+        {
+          "nama": "Mira",
+          "aksi": "kaget",
+          "posisi": "kanan"
+        }
+      ]
+    },
+    {
+      "teks": "Nih, sprei hotel micro tencel tinggi empat puluh sentimeter. Harganya seratus empat puluh satu ribu enam ratus rupiah!",
+      "latar": "kamar",
+      "tata": "atas_produk",
+      "min": 5,
+      "harga": "Rp141.600",
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "kaget",
+          "posisi": "kiri"
+        },
+        {
+          "nama": "Mira",
+          "aksi": "memberi",
+          "posisi": "kanan",
+          "bawa": "produk",
+          "bicara": true
+        }
+      ]
+    },
+    {
+      "teks": "Bahan micro tencel dengan tinggi empat puluh sentimeter. Ini yang dicari kalau mau sprei motif hotel.",
+      "latar": "kamar",
+      "tata": "goyang",
+      "min": 5,
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "joget",
+          "posisi": "kiri",
+          "bawa": "produk",
+          "bicara": true
+        },
+        {
+          "nama": "Mira",
+          "aksi": "tertawa",
+          "posisi": "kanan"
+        }
+      ]
+    },
+    {
+      "teks": "Udah terjual sepuluh ribu lebih, ratingnya empat koma delapan.",
+      "latar": "senja",
+      "tata": "goyang",
+      "min": 5,
+      "chat": [
+        {
+          "dari": "kiri",
+          "teks": "Terjual 10RB+",
+          "centang": false
+        },
+        {
+          "dari": "kanan",
+          "teks": "Rating 4,8",
+          "centang": false
+        }
+      ],
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "joget",
+          "posisi": "kiri"
+        },
+        {
+          "nama": "Mira",
+          "aksi": "joget",
+          "posisi": "kanan"
+        }
+      ]
+    },
+    {
+      "teks": "Klik link di bio, cari kode seratus tiga puluh dua. Kamar kamu butuh sprei warna apa?",
+      "latar": "senja",
+      "tata": "goyang",
+      "efek": "panah",
+      "min": 5,
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "melambai",
+          "posisi": "kiri",
+          "bicara": true
+        },
+        {
+          "nama": "Mira",
+          "aksi": "melambai",
+          "posisi": "kanan"
+        }
+      ]
+    }
+  ]
+}
