@@ -1,0 +1,131 @@
+{
+  "judul": "RIMU Botol Spray Tekanan Tinggi 300ml/200ml",
+  "judul_layar": "Minyak goreng selalu tumpah?",
+  "suara": "id-ID-GadisNeural",
+  "musik": "ceria",
+  "produk_folder": "cerita/145-rimu-botol-spray-tekanan-tinggi-botol-se",
+  "produk_foto": "cerita/145-rimu-botol-spray-tekanan-tinggi-botol-se/produk.jpg",
+  "produk_label": "BOTOL SPRAY",
+  "tokoh": {
+    "Andi": {
+      "jenis": "laki",
+      "baju": "biru"
+    },
+    "Mira": {
+      "jenis": "perempuan",
+      "baju": "merah muda",
+      "rambut": "coklat"
+    }
+  },
+  "adegan": [
+    {
+      "teks": "Andi mau goreng telur, tapi minyaknya di botol besar. Tuang sedikit, malah tumpah ke mana-mana. Repot kan?",
+      "latar": "dapur",
+      "tata": "penuh",
+      "min": 5,
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "panik",
+          "posisi": "kiri"
+        },
+        {
+          "nama": "Mira",
+          "aksi": "kaget",
+          "posisi": "kanan"
+        }
+      ]
+    },
+    {
+      "teks": "Nih, botol semprot dengan tekanan tinggi, isi tiga ratus atau dua ratus mili. Harganya tiga puluh empat ribu dua ratus rupiah!",
+      "latar": "dapur",
+      "tata": "atas_produk",
+      "min": 5,
+      "harga": "Rp34.200",
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "kaget",
+          "posisi": "kiri"
+        },
+        {
+          "nama": "Mira",
+          "aksi": "memberi",
+          "posisi": "kanan",
+          "bawa": "produk",
+          "bicara": true
+        }
+      ]
+    },
+    {
+      "teks": "Tinggal tekan, minyaknya keluar halus dan merata. Tidak perlu tuang-tuang lagi, jadi lebih rapi di dapur.",
+      "latar": "dapur",
+      "tata": "goyang",
+      "min": 5,
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "joget",
+          "posisi": "kiri",
+          "bawa": "produk",
+          "bicara": true
+        },
+        {
+          "nama": "Mira",
+          "aksi": "tertawa",
+          "posisi": "kanan"
+        }
+      ]
+    },
+    {
+      "teks": "Sudah terjual sepuluh ribu lebih, ratingnya empat koma delapan. Banyak yang sudah pakai di rumah.",
+      "latar": "senja",
+      "tata": "goyang",
+      "min": 5,
+      "chat": [
+        {
+          "dari": "kiri",
+          "teks": "Terjual 10RB+",
+          "centang": false
+        },
+        {
+          "dari": "kanan",
+          "teks": "Rating 4,8",
+          "centang": false
+        }
+      ],
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "joget",
+          "posisi": "kiri"
+        },
+        {
+          "nama": "Mira",
+          "aksi": "joget",
+          "posisi": "kanan"
+        }
+      ]
+    },
+    {
+      "teks": "Klik link di bio, cari kode seratus empat puluh lima. Di rumah, minyak gorengmu masih dituang atau sudah disemprot?",
+      "latar": "senja",
+      "tata": "goyang",
+      "efek": "panah",
+      "min": 5,
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "melambai",
+          "posisi": "kiri",
+          "bicara": true
+        },
+        {
+          "nama": "Mira",
+          "aksi": "melambai",
+          "posisi": "kanan"
+        }
+      ]
+    }
+  ]
+}
