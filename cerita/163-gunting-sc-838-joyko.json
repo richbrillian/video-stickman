@@ -1,0 +1,131 @@
+{
+  "judul": "Gunting Serbaguna Joyko SC-838",
+  "judul_layar": "Gunting tumpul bikin repot?",
+  "suara": "id-ID-GadisNeural",
+  "musik": "ceria",
+  "produk_folder": "cerita/163-gunting-sc-838-joyko",
+  "produk_foto": "cerita/163-gunting-sc-838-joyko/produk.jpg",
+  "produk_label": "GUNTING",
+  "tokoh": {
+    "Andi": {
+      "jenis": "laki",
+      "baju": "biru"
+    },
+    "Mira": {
+      "jenis": "perempuan",
+      "baju": "merah muda",
+      "rambut": "coklat"
+    }
+  },
+  "adegan": [
+    {
+      "teks": "Mau bungkus paket, guntingnya tumpul. Kertas jadi sobek, lakban kusut ke mana-mana. Sebel kan?",
+      "latar": "kamar",
+      "tata": "penuh",
+      "min": 5,
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "panik",
+          "posisi": "kiri"
+        },
+        {
+          "nama": "Mira",
+          "aksi": "kaget",
+          "posisi": "kanan"
+        }
+      ]
+    },
+    {
+      "teks": "Nih, gunting serbaguna Joyko SC delapan tiga delapan. Harganya sebelas ribu sembilan ratus rupiah!",
+      "latar": "kamar",
+      "tata": "atas_produk",
+      "min": 5,
+      "harga": "Rp11.900",
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "kaget",
+          "posisi": "kiri"
+        },
+        {
+          "nama": "Mira",
+          "aksi": "memberi",
+          "posisi": "kanan",
+          "bicara": true,
+          "bawa": "produk"
+        }
+      ]
+    },
+    {
+      "teks": "Buat potong kertas, plastik, sampai kardus paket. Satu gunting untuk banyak keperluan di rumah.",
+      "latar": "kamar",
+      "tata": "goyang",
+      "min": 5,
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "joget",
+          "posisi": "kiri",
+          "bawa": "produk",
+          "bicara": true
+        },
+        {
+          "nama": "Mira",
+          "aksi": "tertawa",
+          "posisi": "kanan"
+        }
+      ]
+    },
+    {
+      "teks": "Sudah terjual sepuluh ribu lebih, ratingnya empat koma sembilan. Banyak yang sudah pakai di rumah.",
+      "latar": "senja",
+      "tata": "goyang",
+      "min": 5,
+      "chat": [
+        {
+          "dari": "kiri",
+          "teks": "Terjual 10RB+",
+          "centang": false
+        },
+        {
+          "dari": "kanan",
+          "teks": "Rating 4,9",
+          "centang": false
+        }
+      ],
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "joget",
+          "posisi": "kiri"
+        },
+        {
+          "nama": "Mira",
+          "aksi": "joget",
+          "posisi": "kanan"
+        }
+      ]
+    },
+    {
+      "teks": "Klik link di bio, cari kode seratus enam puluh tiga. Gunting di rumahmu masih tumpul?",
+      "latar": "senja",
+      "tata": "goyang",
+      "efek": "panah",
+      "min": 5,
+      "tokoh": [
+        {
+          "nama": "Andi",
+          "aksi": "melambai",
+          "posisi": "kiri",
+          "bicara": true
+        },
+        {
+          "nama": "Mira",
+          "aksi": "melambai",
+          "posisi": "kanan"
+        }
+      ]
+    }
+  ]
+}
