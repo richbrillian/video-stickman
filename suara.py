@@ -18,6 +18,7 @@ async def satu(dasar, suara, rate, pitch, teks):
 
 
 async def main():
+    gagal = []
     for berkas in sorted(glob.glob("naskah/*.txt")):
         folder = os.path.join("hasil", os.path.splitext(os.path.basename(berkas))[0])
         os.makedirs(folder, exist_ok=True)
@@ -36,8 +37,11 @@ async def main():
                 except Exception as e:
                     print("ulang", nama, e)
                     if coba == 3:
-                        raise
-                    await asyncio.sleep(3 * (coba + 1))
+                        gagal.append(f"{berkas} {nama}: {e!r}")
+                    await asyncio.sleep(4 * (coba + 1))
+
+    os.makedirs("hasil", exist_ok=True)
+    open("hasil/log.txt", "w").write("\n".join(gagal) or "semua ok")
 
 
 asyncio.run(main())
