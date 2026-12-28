@@ -31,7 +31,7 @@ async def main():
                 continue
             for coba in range(4):
                 try:
-                    await satu(dasar, suara, rate, pitch, teks)
+                    await asyncio.wait_for(satu(dasar, suara, rate, pitch, teks), 30)
                     print("ok", nama)
                     break
                 except Exception as e:

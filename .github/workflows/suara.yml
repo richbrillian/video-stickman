@@ -3,6 +3,9 @@ on:
   push:
     branches: [suara-lidiawati]
     paths: ["naskah/**", "suara.py", ".github/workflows/suara.yml"]
+concurrency:
+  group: suara
+  cancel-in-progress: true
 permissions:
   contents: write
 jobs:
@@ -15,7 +18,7 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install edge-tts
-      - run: python suara.py
+      - run: timeout 600 python -u suara.py || true
       - name: Simpan suara
         run: |
           git config user.name "suara-bot"
