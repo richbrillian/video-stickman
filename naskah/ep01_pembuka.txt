@@ -1,0 +1,18 @@
+andrew_01|en-US-AndrewNeural|-4%|-2Hz|This is me, at nine fourteen in the morning.
+andrew_02|en-US-AndrewNeural|-4%|-2Hz|I have been my wife for two hours and fourteen minutes.
+andrew_03|en-US-AndrewNeural|+2%|+2Hz|The washing machine is walking toward me.
+andrew_04|en-US-AndrewNeural|+0%|+0Hz|The rice is on fire.
+andrew_05|en-US-AndrewNeural|-6%|-4Hz|Which I did not know rice could do.
+andrew_06|en-US-AndrewNeural|+0%|+0Hz|And I have just learned that we own a washing machine setting called, delicate.
+andrew_07|en-US-AndrewNeural|-12%|-6Hz|We no longer own anything delicate.
+andrew_08|en-US-AndrewNeural|+0%|+0Hz|To understand how I got here, we have to go back to last night,
+andrew_09|en-US-AndrewNeural|-4%|-2Hz|when I said the five most dangerous words in marriage.
+brian_01|en-US-BrianNeural|-4%|-2Hz|This is me, at nine fourteen in the morning.
+brian_02|en-US-BrianNeural|-4%|-2Hz|I have been my wife for two hours and fourteen minutes.
+brian_03|en-US-BrianNeural|+2%|+2Hz|The washing machine is walking toward me.
+brian_04|en-US-BrianNeural|+0%|+0Hz|The rice is on fire.
+brian_05|en-US-BrianNeural|-6%|-4Hz|Which I did not know rice could do.
+brian_06|en-US-BrianNeural|+0%|+0Hz|And I have just learned that we own a washing machine setting called, delicate.
+brian_07|en-US-BrianNeural|-12%|-6Hz|We no longer own anything delicate.
+brian_08|en-US-BrianNeural|+0%|+0Hz|To understand how I got here, we have to go back to last night,
+brian_09|en-US-BrianNeural|-4%|-2Hz|when I said the five most dangerous words in marriage.
