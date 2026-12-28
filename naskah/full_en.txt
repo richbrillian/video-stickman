@@ -1,0 +1,102 @@
+o1|en-US-BrianNeural|-28%|-2Hz|This is me, at nine fourteen in the morning.
+o2|en-US-BrianNeural|-28%|-2Hz|I have been my wife for two hours and fourteen minutes.
+o3|en-US-BrianNeural|-28%|-2Hz|The washing machine is walking toward me.
+o4|en-US-BrianNeural|-28%|-2Hz|The rice is on fire.
+o5|en-US-BrianNeural|-28%|-2Hz|Which I did not know rice could do.
+o6|en-US-BrianNeural|-28%|-2Hz|And I have just learned that we own a washing machine setting called, delicate.
+o7|en-US-BrianNeural|-28%|-2Hz|We no longer own anything delicate.
+o8|en-US-BrianNeural|-28%|-2Hz|To understand how I got here, we have to go back to last night,
+o9|en-US-BrianNeural|-28%|-2Hz|when I said the five most dangerous words in marriage.
+201|en-US-EmmaNeural|-20%|+2Hz|I'm so tired today.
+202|en-US-BrianNeural|-22%|+3Hz|From what? You were home.
+203|en-US-BrianNeural|-28%|-2Hz|I would like to point out that the clock stopped. I'm not joking. The clock heard me.
+204|en-US-EmmaNeural|-20%|+2Hz|From what?
+205|en-US-BrianNeural|-22%|+3Hz|I mean, it's a nice day. You're at home. There's a sofa.
+206|en-US-EmmaNeural|-20%|+2Hz|And your day is hard?
+207|en-US-BrianNeural|-22%|+3Hz|I fix things. I pay things. I carry the water. I deal with the man next door.
+208|en-US-EmmaNeural|-20%|+2Hz|You talk to the man next door about birds.
+209|en-US-BrianNeural|-22%|+3Hz|He has very complicated birds.
+301|en-US-EmmaNeural|-20%|+2Hz|Fine. Tomorrow we swap. My day for your day. Twenty-four hours.
+302|en-US-BrianNeural|-22%|+3Hz|Easy.
+303|en-US-EmmaNeural|-20%|+2Hz|One rule. No asking for help. From anyone.
+304|en-US-BrianNeural|-22%|+3Hz|And the loser?
+305|en-US-EmmaNeural|-20%|+2Hz|The loser says, you were right. Out loud. With eye contact.
+306|en-US-BrianNeural|-28%|-2Hz|I have never been so afraid of three words.
+307|en-US-BrianNeural|-22%|+3Hz|What is this?
+308|en-US-EmmaNeural|-20%|+2Hz|That's the morning.
+401|en-US-BrianNeural|-28%|-2Hz|Seven o'clock. Item one, breakfast. Item two, laundry. Item three, the usual. There were no further details about the usual.
+402|en-US-BrianNeural|-22%|+3Hz|Honey, what's the usual?
+403|en-US-EmmaNeural|-20%|+2Hz|Is that a question? It sounds like asking for help.
+404|en-US-BrianNeural|-22%|+3Hz|No! I was singing!
+405|en-US-BrianNeural|-28%|-2Hz|The bottle said, one cap. But which cap? I own several caps. I made a decision as a man, and I used the whole bottle.
+406|en-US-BrianNeural|-28%|-2Hz|Then I put in the clothes. Whites, colors, one towel, and what I later learned was a sweater. It went in as a sweater. It came out as a sweater for a very serious cat.
+407|en-US-BrianNeural|-22%|+3Hz|Stay. Stay! Good machine.
+501|en-US-BrianNeural|-28%|-2Hz|I want to be clear. I did not ask for help. I made a phone call, and help happened to be on the other end.
+502|en-US-BrianNeural|-22%|+3Hz|Hello, Mom? Not my mom. Her mom. Yes. Hypothetically, if rice is black, is it still rice?
+503|en-US-MichelleNeural|-14%|-8Hz|Turn off the stove.
+504|en-US-BrianNeural|-22%|+3Hz|Hypothetically, it's off.
+505|en-US-MichelleNeural|-14%|-8Hz|Turn it off in real life.
+506|en-US-BrianNeural|-22%|+3Hz|Please don't tell her I called.
+507|en-US-MichelleNeural|-14%|-8Hz|Oh, I won't say a word.
+508|en-US-BrianNeural|-28%|-2Hz|She sounded happy. At the time, I thought that was kindness.
+601|en-US-BrianNeural|-28%|-2Hz|Meanwhile, my wife was having my day. Her list had four items. She was smiling. I remember that smile. It was the last one until dinner.
+602|en-US-EmmaNeural|-20%|+2Hz|Item one. Fix the tap. How hard can one tap be?
+603|en-US-EmmaNeural|-20%|+2Hz|It's fine! It's decorative!
+604|en-US-BrianNeural|-22%|+3Hz|Is everything okay?
+605|en-US-EmmaNeural|-20%|+2Hz|I'm making a fountain! On purpose!
+606|en-US-EmmaNeural|-20%|+2Hz|Item two. Talk to the man next door. Finally, an easy one.
+607|en-US-EmmaNeural|-20%|+2Hz|He has forty-one birds. He is on bird six.
+701|en-US-BrianNeural|-28%|-2Hz|By one o'clock I had finished two items. I looked at the list. The list had grown. I don't know how. I think it eats.
+702|en-US-BrianNeural|-28%|-2Hz|Here is what nobody tells you. I cleaned the kitchen, and then somebody used the kitchen. It was me. I made lunch, and there was a kitchen again. I washed one plate, and behind it was another plate. The work doesn't end. It just waits until you sit down.
+703|en-US-BrianNeural|-22%|+3Hz|Who designed this?
+704|en-US-EmmaNeural|-20%|+2Hz|Electricity. Water. Internet. Why is there a bill for a bill?
+705|en-US-EmmaNeural|-20%|+2Hz|He crossed out all of his.
+711|en-US-BrianNeural|-28%|-2Hz|Four o'clock. The list said, fold the sheets. One of them had elastic corners.
+712|en-US-BrianNeural|-22%|+3Hz|It has no beginning.
+713|en-US-BrianNeural|-28%|-2Hz|I folded it six ways. The sheet won every time. In the end, I put it in the cupboard and closed the door quickly.
+714|en-US-EmmaNeural|-20%|+2Hz|Item three. Carry the water. He does this every week. It's one bottle.
+715|en-US-EmmaNeural|-20%|+2Hz|Why is it heavier than me?
+716|en-US-BrianNeural|-28%|-2Hz|She did not carry the water. She negotiated with it. One step, then a rest. One step, then a rest.
+717|en-US-EmmaNeural|-20%|+2Hz|Don't you dare roll.
+718|en-US-BrianNeural|-28%|-2Hz|It rolled.
+719|en-US-BrianNeural|-22%|+3Hz|What was that?
+720|en-US-EmmaNeural|-20%|+2Hz|Nothing! The water is exploring!
+721|en-US-BrianNeural|-28%|-2Hz|And the rest of the afternoon went like this.
+722|en-US-BrianNeural|-22%|+3Hz|Hello, Mom? How do you remove a sheet from a man?
+723|en-US-MichelleNeural|-14%|-8Hz|Slowly.
+724|en-US-BrianNeural|-22%|+3Hz|Hello, Mom? Is the smoke alarm supposed to sing?
+725|en-US-MichelleNeural|-14%|-8Hz|Open a window, dear.
+726|en-US-BrianNeural|-22%|+3Hz|Hello, Mom? I just wanted to hear your voice.
+727|en-US-MichelleNeural|-14%|-8Hz|I know. Drink some water.
+728|en-US-BrianNeural|-28%|-2Hz|What I didn't know was that her phone had been very busy that day.
+801|en-US-EmmaNeural|-20%|+2Hz|So. How was my day?
+802|en-US-BrianNeural|-22%|+3Hz|Wonderful. Very relaxing. How was mine?
+803|en-US-EmmaNeural|-20%|+2Hz|Lovely. I know a lot about birds.
+804|en-US-BrianNeural|-22%|+3Hz|Is the ceiling crying?
+805|en-US-EmmaNeural|-20%|+2Hz|Is that my sweater on the cat?
+806|en-US-BrianNeural|-22%|+3Hz|We don't have a cat.
+807|en-US-EmmaNeural|-20%|+2Hz|We do now. It came in for the sweater.
+808|en-US-BrianNeural|-22%|+3Hz|Did you ask anyone for help?
+809|en-US-EmmaNeural|-20%|+2Hz|Of course not. Did you?
+810|en-US-BrianNeural|-22%|+3Hz|Never.
+901|en-US-BrianNeural|-28%|-2Hz|Two phones. One name. No way out.
+902|en-US-EmmaNeural|-20%|+2Hz|Why is my mother calling you?
+903|en-US-BrianNeural|-22%|+3Hz|Why is your mother calling you, at the same time?
+904|en-US-MichelleNeural|-14%|-8Hz|Because I have a very good phone plan! Open the door! I brought rice, a plumber's number, and a small sweater!
+905|en-US-BrianNeural|-22%|+3Hz|You called her?
+906|en-US-EmmaNeural|-20%|+2Hz|Six times. You?
+907|en-US-BrianNeural|-22%|+3Hz|Nine.
+908|en-US-MichelleNeural|-14%|-8Hz|Eleven! He's not counting the crying!
+1001|en-US-BrianNeural|-22%|+3Hz|I sat down four times today. For a total of one minute.
+1002|en-US-EmmaNeural|-20%|+2Hz|I paid three bills today, and I felt each one in my knees.
+1003|en-US-BrianNeural|-22%|+3Hz|I thought you were resting at home.
+1004|en-US-EmmaNeural|-20%|+2Hz|I thought you were just talking about birds.
+1005|en-US-BrianNeural|-22%|+3Hz|You were right.
+1006|en-US-EmmaNeural|-20%|+2Hz|You were right.
+1007|en-US-BrianNeural|-28%|-2Hz|With eye contact. It didn't hurt as much as I expected.
+1008|en-US-EmmaNeural|-20%|+2Hz|By the way, buy the fishing trip.
+1009|en-US-BrianNeural|-22%|+3Hz|What fishing trip?
+1010|en-US-EmmaNeural|-20%|+2Hz|Nothing. I was singing.
+1011|en-US-BrianNeural|-28%|-2Hz|So now we have a new system. We don't swap lives. We split the list. She does half, I do half, and the cat does nothing, but he looks great in the sweater.
+1012|en-US-BrianNeural|-28%|-2Hz|Who would last longer at your house, you or your partner? Be honest in the comments. We will not call your mother.
+1013|en-US-MichelleNeural|-14%|-8Hz|I might!

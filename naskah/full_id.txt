@@ -1,0 +1,102 @@
+o1|id-ID-ArdiNeural|-10%|-2Hz|Ini gue, jam sembilan lewat empat belas pagi.
+o2|id-ID-ArdiNeural|-10%|-2Hz|Gue udah jadi istri gue selama dua jam empat belas menit.
+o3|id-ID-ArdiNeural|-10%|-2Hz|Mesin cucinya jalan ke arah gue.
+o4|id-ID-ArdiNeural|-10%|-2Hz|Nasinya kebakaran.
+o5|id-ID-ArdiNeural|-10%|-2Hz|Gue baru tahu nasi bisa kebakaran.
+o6|id-ID-ArdiNeural|-10%|-2Hz|Dan gue baru tahu, mesin cuci kami punya tombol khusus, buat baju halus.
+o7|id-ID-ArdiNeural|-10%|-2Hz|Sekarang kami nggak punya baju halus lagi.
+o8|id-ID-ArdiNeural|-10%|-2Hz|Biar paham kenapa gue bisa begini, kita mundur dulu ke tadi malam,
+o9|id-ID-ArdiNeural|-10%|-2Hz|waktu gue ngucapin kalimat paling berbahaya dalam pernikahan.
+201|id-ID-GadisNeural|-8%|+6Hz|Capek banget aku hari ini.
+202|id-ID-ArdiNeural|-6%|+4Hz|Capek apa? Kan di rumah aja.
+203|id-ID-ArdiNeural|-10%|-2Hz|Perhatikan, jamnya sampai berhenti. Gue nggak bercanda. Jamnya dengar.
+204|id-ID-GadisNeural|-8%|+6Hz|Capek apa?
+205|id-ID-ArdiNeural|-6%|+4Hz|Maksudku, harinya enak. Kamu di rumah. Ada sofa.
+206|id-ID-GadisNeural|-8%|+6Hz|Emang harimu berat, Mas?
+207|id-ID-ArdiNeural|-6%|+4Hz|Aku benerin barang. Bayar tagihan. Angkat galon. Ngurusin tetangga sebelah.
+208|id-ID-GadisNeural|-8%|+6Hz|Kamu sama tetangga sebelah cuma ngobrolin burung.
+209|id-ID-ArdiNeural|-6%|+4Hz|Burungnya rumit banget, lho.
+301|id-ID-GadisNeural|-8%|+6Hz|Oke. Besok kita tukar. Hariku jadi harimu. Dua puluh empat jam.
+302|id-ID-ArdiNeural|-6%|+4Hz|Gampang.
+303|id-ID-GadisNeural|-8%|+6Hz|Satu aturan. Nggak boleh minta tolong. Ke siapa pun.
+304|id-ID-ArdiNeural|-6%|+4Hz|Kalau kalah?
+305|id-ID-GadisNeural|-8%|+6Hz|Yang kalah harus bilang, kamu benar. Yang keras. Sambil tatap mata.
+306|id-ID-ArdiNeural|-10%|-2Hz|Belum pernah gue setakut ini sama dua kata.
+307|id-ID-ArdiNeural|-6%|+4Hz|Ini apa?
+308|id-ID-GadisNeural|-8%|+6Hz|Itu baru paginya.
+401|id-ID-ArdiNeural|-10%|-2Hz|Jam tujuh. Nomor satu, sarapan. Nomor dua, cucian. Nomor tiga, yang biasa. Nggak ada penjelasan yang biasa itu apa.
+402|id-ID-ArdiNeural|-6%|+4Hz|Sayang, yang biasa itu apa?
+403|id-ID-GadisNeural|-8%|+6Hz|Itu nanya? Kok kayak minta tolong?
+404|id-ID-ArdiNeural|-6%|+4Hz|Nggak! Aku lagi nyanyi!
+405|id-ID-ArdiNeural|-10%|-2Hz|Di botolnya tertulis, satu tutup. Tutup yang mana? Gue ambil keputusan sebagai laki-laki. Gue tuang satu botol.
+406|id-ID-ArdiNeural|-10%|-2Hz|Terus gue masukin semua baju. Putih, warna, handuk, sama satu sweter. Masuknya sweter istri gue. Keluarnya sweter buat kucing yang sangat serius.
+407|id-ID-ArdiNeural|-6%|+4Hz|Diam. Diam! Mesin pintar.
+501|id-ID-ArdiNeural|-10%|-2Hz|Biar jelas ya. Gue nggak minta tolong. Gue cuma nelepon, dan kebetulan di ujung sana ada pertolongan.
+502|id-ID-ArdiNeural|-6%|+4Hz|Halo, Bu? Iya, ini menantu Ibu. Misalnya ya, Bu, kalau nasi warnanya hitam, itu masih nasi?
+503|id-ID-GadisNeural|-14%|-16Hz|Matikan kompornya.
+504|id-ID-ArdiNeural|-6%|+4Hz|Misalnya, udah mati, Bu.
+505|id-ID-GadisNeural|-14%|-16Hz|Matikan yang beneran.
+506|id-ID-ArdiNeural|-6%|+4Hz|Jangan bilang dia ya, Bu, kalau aku nelepon.
+507|id-ID-GadisNeural|-14%|-16Hz|Tenang, Ibu nggak bilang apa-apa.
+508|id-ID-ArdiNeural|-10%|-2Hz|Suaranya senang banget. Waktu itu, gue kira itu kebaikan.
+601|id-ID-ArdiNeural|-10%|-2Hz|Sementara itu, istri gue menjalani hari gue. Daftarnya cuma empat. Dia senyum. Gue ingat senyum itu. Itu yang terakhir sampai makan malam.
+602|id-ID-GadisNeural|-8%|+6Hz|Nomor satu. Benerin keran. Sesusah apa sih satu keran?
+603|id-ID-GadisNeural|-8%|+6Hz|Nggak apa-apa! Ini hiasan!
+604|id-ID-ArdiNeural|-6%|+4Hz|Semuanya aman?
+605|id-ID-GadisNeural|-8%|+6Hz|Aku lagi bikin air mancur! Sengaja!
+606|id-ID-GadisNeural|-8%|+6Hz|Nomor dua. Ngobrol sama tetangga. Akhirnya, yang gampang.
+607|id-ID-GadisNeural|-8%|+6Hz|Burungnya ada empat puluh satu. Ini baru burung keenam.
+701|id-ID-ArdiNeural|-10%|-2Hz|Sampai jam satu, gue baru selesai dua. Gue lihat daftarnya. Daftarnya tambah panjang. Entah gimana. Kayaknya dia makan.
+702|id-ID-ArdiNeural|-10%|-2Hz|Ini yang nggak pernah dikasih tahu. Gue bersihin dapur, terus ada yang pakai dapurnya. Gue sendiri. Gue cuci satu piring, di belakangnya ada piring lagi. Kerjaannya nggak pernah habis. Dia cuma nunggu sampai lu duduk.
+703|id-ID-ArdiNeural|-6%|+4Hz|Siapa sih yang bikin sistem ini?
+704|id-ID-GadisNeural|-8%|+6Hz|Listrik. Air. Internet. Kok ada tagihan buat bayar tagihan?
+705|id-ID-GadisNeural|-8%|+6Hz|Punya dia sendiri, dicoret semua.
+711|id-ID-ArdiNeural|-10%|-2Hz|Jam empat. Di daftar tertulis, lipat seprai. Salah satunya ada karetnya.
+712|id-ID-ArdiNeural|-6%|+4Hz|Ini ujungnya di mana?
+713|id-ID-ArdiNeural|-10%|-2Hz|Gue lipat enam cara. Seprainya menang terus. Akhirnya gue jejalin ke lemari, terus pintunya cepat-cepat gue tutup.
+714|id-ID-GadisNeural|-8%|+6Hz|Nomor tiga. Angkat galon. Dia tiap minggu begini. Cuma satu galon.
+715|id-ID-GadisNeural|-8%|+6Hz|Kok lebih berat dari aku?
+716|id-ID-ArdiNeural|-10%|-2Hz|Dia nggak ngangkat galonnya. Dia negosiasi. Satu langkah, istirahat. Satu langkah, istirahat.
+717|id-ID-GadisNeural|-8%|+6Hz|Awas ya, jangan ngegelinding.
+718|id-ID-ArdiNeural|-10%|-2Hz|Ngegelinding.
+719|id-ID-ArdiNeural|-6%|+4Hz|Suara apa itu?
+720|id-ID-GadisNeural|-8%|+6Hz|Bukan apa-apa! Galonnya lagi jalan-jalan!
+721|id-ID-ArdiNeural|-10%|-2Hz|Dan sisa sore itu berjalan seperti ini.
+722|id-ID-ArdiNeural|-6%|+4Hz|Halo, Bu? Cara ngelepas seprai dari badan orang gimana?
+723|id-ID-GadisNeural|-14%|-16Hz|Pelan-pelan.
+724|id-ID-ArdiNeural|-6%|+4Hz|Halo, Bu? Alarm asap itu memang harus nyanyi?
+725|id-ID-GadisNeural|-14%|-16Hz|Buka jendela, Nak.
+726|id-ID-ArdiNeural|-6%|+4Hz|Halo, Bu? Aku cuma pengin dengar suara Ibu.
+727|id-ID-GadisNeural|-14%|-16Hz|Ibu paham. Minum dulu.
+728|id-ID-ArdiNeural|-10%|-2Hz|Yang gue nggak tahu, hari itu telepon Ibu memang sibuk banget.
+801|id-ID-GadisNeural|-8%|+6Hz|Jadi. Gimana hariku?
+802|id-ID-ArdiNeural|-6%|+4Hz|Enak banget. Santai. Kalau hariku?
+803|id-ID-GadisNeural|-8%|+6Hz|Seru. Aku jadi tahu banyak soal burung.
+804|id-ID-ArdiNeural|-6%|+4Hz|Itu plafonnya nangis?
+805|id-ID-GadisNeural|-8%|+6Hz|Itu sweterku kok dipakai kucing?
+806|id-ID-ArdiNeural|-6%|+4Hz|Kita kan nggak punya kucing.
+807|id-ID-GadisNeural|-8%|+6Hz|Sekarang punya. Dia masuk gara-gara sweternya.
+808|id-ID-ArdiNeural|-6%|+4Hz|Kamu ada minta tolong ke orang?
+809|id-ID-GadisNeural|-8%|+6Hz|Nggak lah. Kamu?
+810|id-ID-ArdiNeural|-6%|+4Hz|Nggak pernah.
+901|id-ID-ArdiNeural|-10%|-2Hz|Dua HP. Satu nama. Nggak bisa kabur.
+902|id-ID-GadisNeural|-8%|+6Hz|Kok ibuku nelepon kamu?
+903|id-ID-ArdiNeural|-6%|+4Hz|Kok ibumu nelepon kamu juga, barengan?
+904|id-ID-GadisNeural|-14%|-16Hz|Soalnya paket telepon Ibu lagi bagus! Buka pintunya! Ibu bawa nasi, nomor tukang ledeng, sama sweter kecil!
+905|id-ID-ArdiNeural|-6%|+4Hz|Kamu nelepon Ibu?
+906|id-ID-GadisNeural|-8%|+6Hz|Enam kali. Kamu?
+907|id-ID-ArdiNeural|-6%|+4Hz|Sembilan.
+908|id-ID-GadisNeural|-14%|-16Hz|Sebelas! Yang nangis nggak dia hitung!
+1001|id-ID-ArdiNeural|-6%|+4Hz|Hari ini aku cuma duduk empat kali. Totalnya satu menit.
+1002|id-ID-GadisNeural|-8%|+6Hz|Hari ini aku bayar tiga tagihan. Lemasnya sampai ke lutut.
+1003|id-ID-ArdiNeural|-6%|+4Hz|Aku kira kamu di rumah tinggal istirahat.
+1004|id-ID-GadisNeural|-8%|+6Hz|Aku kira kamu cuma ngobrolin burung.
+1005|id-ID-ArdiNeural|-6%|+4Hz|Kamu benar.
+1006|id-ID-GadisNeural|-8%|+6Hz|Kamu yang benar.
+1007|id-ID-ArdiNeural|-10%|-2Hz|Sambil tatap mata. Ternyata nggak sesakit yang gue bayangin.
+1008|id-ID-GadisNeural|-8%|+6Hz|Oh iya, Mas. Berangkat aja mancingnya.
+1009|id-ID-ArdiNeural|-6%|+4Hz|Mancing apa?
+1010|id-ID-GadisNeural|-8%|+6Hz|Nggak. Aku lagi nyanyi.
+1011|id-ID-ArdiNeural|-10%|-2Hz|Sekarang kami punya sistem baru. Bukan tukar hidup, tapi bagi daftar. Dia separuh, gue separuh. Kucingnya nggak ngapa-ngapain, tapi ganteng pakai sweter.
+1012|id-ID-ArdiNeural|-10%|-2Hz|Di rumah kalian, siapa yang lebih kuat bertahan? Jujur di kolom komentar ya. Kami nggak bakal nelepon ibu kalian.
+1013|id-ID-GadisNeural|-14%|-16Hz|Ibu yang nelepon!
