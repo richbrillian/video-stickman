@@ -1,0 +1,75 @@
+s02_01_W|en-US-EmmaNeural|-20%|+2Hz|I'm so tired today.
+s02_02_H|en-US-BrianNeural|-22%|+3Hz|From what? You were home.
+s02_03_N|en-US-BrianNeural|-28%|-2Hz|I would like to point out that the clock stopped. I'm not joking. The clock heard me.
+s02_04_W|en-US-EmmaNeural|-20%|+2Hz|From what?
+s02_05_H|en-US-BrianNeural|-22%|+3Hz|I mean, it's a nice day. You're at home. There's a sofa.
+s02_06_W|en-US-EmmaNeural|-20%|+2Hz|And your day is hard?
+s02_07_H|en-US-BrianNeural|-22%|+3Hz|I fix things. I pay things. I carry the water. I deal with the man next door.
+s02_08_W|en-US-EmmaNeural|-20%|+2Hz|You talk to the man next door about birds.
+s02_09_H|en-US-BrianNeural|-22%|+3Hz|He has very complicated birds.
+s03_01_W|en-US-EmmaNeural|-20%|+2Hz|Fine. Tomorrow we swap. My day for your day. Twenty-four hours.
+s03_02_H|en-US-BrianNeural|-22%|+3Hz|Easy.
+s03_03_W|en-US-EmmaNeural|-20%|+2Hz|One rule. No asking for help. From anyone.
+s03_04_H|en-US-BrianNeural|-22%|+3Hz|And the loser?
+s03_05_W|en-US-EmmaNeural|-20%|+2Hz|The loser says, you were right. Out loud. With eye contact.
+s03_06_N|en-US-BrianNeural|-28%|-2Hz|I have never been so afraid of three words.
+s03_07_H|en-US-BrianNeural|-22%|+3Hz|What is this?
+s03_08_W|en-US-EmmaNeural|-20%|+2Hz|That's the morning.
+s04_01_N|en-US-BrianNeural|-28%|-2Hz|Seven o'clock. Item one, breakfast. Item two, laundry. Item three, the usual. There were no further details about the usual.
+s04_02_H|en-US-BrianNeural|-22%|+3Hz|Honey, what's the usual?
+s04_03_W|en-US-EmmaNeural|-20%|+2Hz|Is that a question? It sounds like asking for help.
+s04_04_H|en-US-BrianNeural|-22%|+3Hz|No! I was singing!
+s04_05_N|en-US-BrianNeural|-28%|-2Hz|The bottle said, one cap. But which cap? I own several caps. I made a decision as a man, and I used the whole bottle.
+s04_06_N|en-US-BrianNeural|-28%|-2Hz|Then I put in the clothes. Whites, colors, one towel, and what I later learned was a sweater. It went in as a sweater. It came out as a sweater for a very serious cat.
+s04_07_H|en-US-BrianNeural|-22%|+3Hz|Stay. Stay! Good machine.
+s05_01_N|en-US-BrianNeural|-28%|-2Hz|I want to be clear. I did not ask for help. I made a phone call, and help happened to be on the other end.
+s05_02_H|en-US-BrianNeural|-22%|+3Hz|Hello, Mom? Not my mom. Her mom. Yes. Hypothetically, if rice is black, is it still rice?
+s05_03_M|en-US-MichelleNeural|-14%|-8Hz|Turn off the stove.
+s05_04_H|en-US-BrianNeural|-22%|+3Hz|Hypothetically, it's off.
+s05_05_M|en-US-MichelleNeural|-14%|-8Hz|Turn it off in real life.
+s05_06_H|en-US-BrianNeural|-22%|+3Hz|Please don't tell her I called.
+s05_07_M|en-US-MichelleNeural|-14%|-8Hz|Oh, I won't say a word.
+s05_08_N|en-US-BrianNeural|-28%|-2Hz|She sounded happy. At the time, I thought that was kindness.
+s06_01_N|en-US-BrianNeural|-28%|-2Hz|Meanwhile, my wife was having my day. Her list had four items. She was smiling. I remember that smile. It was the last one until dinner.
+s06_02_W|en-US-EmmaNeural|-20%|+2Hz|Item one. Fix the tap. How hard can one tap be?
+s06_03_W|en-US-EmmaNeural|-20%|+2Hz|It's fine! It's decorative!
+s06_04_H|en-US-BrianNeural|-22%|+3Hz|Is everything okay?
+s06_05_W|en-US-EmmaNeural|-20%|+2Hz|I'm making a fountain! On purpose!
+s06_06_W|en-US-EmmaNeural|-20%|+2Hz|Item two. Talk to the man next door. Finally, an easy one.
+s06_07_W|en-US-EmmaNeural|-20%|+2Hz|He has forty-one birds. He is on bird six.
+s07_01_N|en-US-BrianNeural|-28%|-2Hz|By one o'clock I had finished two items. I looked at the list. The list had grown. I don't know how. I think it eats.
+s07_02_N|en-US-BrianNeural|-28%|-2Hz|Here is what nobody tells you. I cleaned the kitchen, and then somebody used the kitchen. It was me. I made lunch, and there was a kitchen again. I washed one plate, and behind it was another plate. The work doesn't end. It just waits until you sit down.
+s07_03_H|en-US-BrianNeural|-22%|+3Hz|Who designed this?
+s07_04_W|en-US-EmmaNeural|-20%|+2Hz|Electricity. Water. Internet. Why is there a bill for a bill?
+s07_05_W|en-US-EmmaNeural|-20%|+2Hz|He crossed out all of his.
+s08_01_W|en-US-EmmaNeural|-20%|+2Hz|So. How was my day?
+s08_02_H|en-US-BrianNeural|-22%|+3Hz|Wonderful. Very relaxing. How was mine?
+s08_03_W|en-US-EmmaNeural|-20%|+2Hz|Lovely. I know a lot about birds.
+s08_04_H|en-US-BrianNeural|-22%|+3Hz|Is the ceiling crying?
+s08_05_W|en-US-EmmaNeural|-20%|+2Hz|Is that my sweater on the cat?
+s08_06_H|en-US-BrianNeural|-22%|+3Hz|We don't have a cat.
+s08_07_W|en-US-EmmaNeural|-20%|+2Hz|We do now. It came in for the sweater.
+s08_08_H|en-US-BrianNeural|-22%|+3Hz|Did you ask anyone for help?
+s08_09_W|en-US-EmmaNeural|-20%|+2Hz|Of course not. Did you?
+s08_10_H|en-US-BrianNeural|-22%|+3Hz|Never.
+s09_01_N|en-US-BrianNeural|-28%|-2Hz|Two phones. One name. No way out.
+s09_02_W|en-US-EmmaNeural|-20%|+2Hz|Why is my mother calling you?
+s09_03_H|en-US-BrianNeural|-22%|+3Hz|Why is your mother calling you, at the same time?
+s09_04_M|en-US-MichelleNeural|-14%|-8Hz|Because I have a very good phone plan! Open the door! I brought rice, a plumber's number, and a small sweater!
+s09_05_H|en-US-BrianNeural|-22%|+3Hz|You called her?
+s09_06_W|en-US-EmmaNeural|-20%|+2Hz|Six times. You?
+s09_07_H|en-US-BrianNeural|-22%|+3Hz|Nine.
+s09_08_M|en-US-MichelleNeural|-14%|-8Hz|Eleven! He's not counting the crying!
+s10_01_H|en-US-BrianNeural|-22%|+3Hz|I sat down four times today. For a total of one minute.
+s10_02_W|en-US-EmmaNeural|-20%|+2Hz|I paid three bills today, and I felt each one in my knees.
+s10_03_H|en-US-BrianNeural|-22%|+3Hz|I thought you were resting at home.
+s10_04_W|en-US-EmmaNeural|-20%|+2Hz|I thought you were just talking about birds.
+s10_05_H|en-US-BrianNeural|-22%|+3Hz|You were right.
+s10_06_W|en-US-EmmaNeural|-20%|+2Hz|You were right.
+s10_07_N|en-US-BrianNeural|-28%|-2Hz|With eye contact. It didn't hurt as much as I expected.
+s10_08_W|en-US-EmmaNeural|-20%|+2Hz|By the way, buy the fishing trip.
+s10_09_H|en-US-BrianNeural|-22%|+3Hz|What fishing trip?
+s10_10_W|en-US-EmmaNeural|-20%|+2Hz|Nothing. I was singing.
+s10_11_N|en-US-BrianNeural|-28%|-2Hz|So now we have a new system. We don't swap lives. We split the list. She does half, I do half, and the cat does nothing, but he looks great in the sweater.
+s10_12_N|en-US-BrianNeural|-28%|-2Hz|Who would last longer at your house, you or your partner? Be honest in the comments. We will not call your mother.
+s10_13_M|en-US-MichelleNeural|-14%|-8Hz|I might!
