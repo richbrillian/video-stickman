@@ -201,6 +201,34 @@ def garis_cepat(c, t, warna="#ffffff"):
         c.d.line((x * S, y * S, (x + L_) * S, y * S), fill=warna, width=int(acak(i + 4, 2, 6)) * S)
 
 
+def mobil(c, x, y, t, r=0.0, sk=1.0, m1=0.0, m2=0.0, panik=True, isi=True):
+    """Mobil kecil merah, istri menyetir (depan), gue di sebelah (belakang)."""
+    P = lambda pts: putar(x, y, r, pts, sk)
+    c.poly(P([(-120, -120), (-84, -236), (92, -236), (150, -120)]), "#ff6b5e", 6 * sk)
+    c.poly(P([(-104, -122), (-74, -222), (84, -222), (134, -122)]), "#bfe9ff", 4 * sk)
+    a = P([(-44, -10)])[0]; b = P([(64, -10)])[0]
+    if isi: tokoh(c, "gue", a[0], a[1], t * 13, "duduk", "takut", m1, .66 * sk, r, 1, None, ((-60, -215 + 20 * sin(t * 17)), (54, -225 - 20 * sin(t * 15))))
+    if isi: tokoh(c, "istri", b[0], b[1], t * 11, "duduk", "kaget" if panik else "senang", m2, .66 * sk, r, 1, None, ((40, -120), (64, -130 + 14 * sin(t * 14))))
+    c.garis(P([(-2, -122), (6, -222)]), 9 * sk, "#e8453c", 3)
+    c.poly(P([(-190, -30), (-196, -104), (-120, -126), (150, -126), (214, -104), (222, -30)]), "#e8453c", 6 * sk)
+    c.poly(P([(-190, -52), (-192, -72), (218, -72), (220, -52)]), "#ffe9e0")
+    for q, w in ((-196, "#ffb13b"), (212, "#fff6c8")): e = P([(q, -92)])[0]; c.ell(*e, 13 * sk, 13 * sk, w, 4 * sk)
+    for q in (-108, 130):
+        e = P([(q, -30)])[0]; c.ell(*e, 42 * sk, 42 * sk, "#2a2036", 4 * sk); c.ell(*e, 22 * sk, 22 * sk, "#cfc6e8")
+        for i in range(2): w = t * 16 + i * pi / 2; c.garis([(e[0] - 20 * sk * cos(w), e[1] - 20 * sk * sin(w)), (e[0] + 20 * sk * cos(w), e[1] + 20 * sk * sin(w))], 5 * sk, "#5a5278", 0)
+    e = P([(20, -98)])[0]; c.poly(putar(e[0], e[1], r, [(-34, -13), (34, -13), (34, 13), (-34, 13)], sk), "#ffe14d", 3 * sk)
+
+
+def kecoa(c, x, y, t, sk=1.0, r=0.0):
+    w = abs(sin(t * 40)); P = lambda pts: putar(x, y, r, pts, sk)
+    for q in (-1, 1): c.poly(P([(-6, -10), (-60, -58 * w - 14 + q * 6), (-84, -30 * w - 6), (-30, 2)]), "#e8c38a", 3 * sk)
+    for i in range(3):
+        for q in (-1, 1): c.garis(P([(-26 + i * 24, 10), (-34 + i * 24 + 8 * sin(t * 30 + i), 40), (-44 + i * 24, 50 + 6 * sin(t * 26 + i * 2))]), 5 * sk, "#4a2314", 0)
+    c.ell(x, y, 58 * sk, 27 * sk, "#8a4a24", 5 * sk); e = P([(52, -8)])[0]; c.ell(*e, 24 * sk, 21 * sk, "#6b3518", 5 * sk)
+    for q in (-20, 4): c.garis(P([(62, -22), (92, -52 + q), (118, -58 + q * 2 + 10 * sin(t * 20))]), 4 * sk, "#4a2314", 0)
+    for q in (48, 66): e = P([(q, -14)])[0]; c.ell(*e, 8 * sk, 9 * sk, "white", 2 * sk); c.ell(e[0] + 2, e[1], 3.5 * sk, 4 * sk, OL)
+
+
 # ---------------------------------------------------------------- latar
 def langit(c, off, senja=False):
     a, b = ((24, 26, 78), (94, 62, 140)) if not senja else ((255, 120, 90), (255, 205, 120))
@@ -293,6 +321,9 @@ def odong(c, x, y, t):
 
 
 # ---------------------------------------------------------------- shot
+SIAPA = ["gue"]
+
+
 def shot(nama, t, d, m):
     c = C(); v = 760; k = min(t / d, 1); g = sin(t * 47) * 3
     masuk = (1 - ease(t / .28)) * 420
@@ -346,9 +377,70 @@ def shot(nama, t, d, m):
     elif nama == "pesan":
         c.kam(330, 640, 1.22 - .14 * ease(k), .015 * sin(t * 3), 0, 0); gang(c, 3000 + 14 * sin(t)); gerobak(c, 560, GY + 10, t)
         x = 330 - 60 * (1 - ease(t / .3)); tokoh(c, "gue", 90, GY + 16, t * 5, "diam", "kaget", 0, 1.0, .05 * sin(t * 4)); tokoh(c, "istri", x, GY + 18 - abs(sin(t * 6)) * 12, t * 8, "diam", "senang" if m < .1 else "kaget", m, 1.08, .07 * sin(t * 6), 1, None, ((-60, -120), (74, -190 + 16 * sin(t * 9))))
+    elif nama.startswith("mobil"):
+        mode = nama.split("_")[1]; r = 0; x, y = 350, GY + 40; off = t * 900 + 700; me = "istri" == SIAPA[0]
+        m1, m2 = (0, m) if me else (m, 0)
+        if mode == "diam":
+            off = 700; c.kam(380, 690, 1.12 + .16 * ease(k), .015 * sin(t * 3), sin(t * 60) * 3, sin(t * 47) * 3); y += sin(t * 40) * 3
+        elif mode == "loncat":
+            u = abs(sin(t * 5)); y -= 130 * u; r = -.22 * cos(t * 5); c.kam(360, 640 - 40 * u, 1.05, .05 * sin(t * 5), -masuk, 14 * (1 - u) * sin(t * 60))
+        elif mode == "ayam":
+            y -= abs(sin(t * 8)) * 16; r = .05 * sin(t * 8); x = 250 + 40 * sin(t * 2); c.kam(360, 650, 1.0 + .06 * sin(t * 3), .05 * sin(t * 3.3), masuk, 0)
+        elif mode == "goyang":
+            y -= abs(sin(t * 9)) * 12; r = .09 * sin(t * 6); x += 110 * sin(t * 3); c.kam(x + 20, 640, 1.25 + .2 * ease(k), .08 * sin(t * 4), sin(t * 50) * 6, 0)
+        elif mode == "muter":
+            r = ease(k) * 6 * pi; y -= 170 * sin(min(1, k) * pi) + 60; c.kam(360, 600, 1.0 - .08 * sin(k * pi), .12 * sin(t * 7), 0, 0)
+        elif mode == "parkir":
+            s = ease(t / .6); off = 1500 + 600 * s; x = -260 + 620 * s; r = .10 * (1 - s); c.kam(360, 660, 1.04 + .05 * ease(k), 0, sin(t * 50) * 14 * max(0, 1 - t / .7), 0)
+        gang(c, off, mode == "ayam")
+        if mode == "parkir":
+            for q in (70, 640): c.garis([(q, GY + 120), (q + 30, GY - 6)], 12, "#ffffff", 0)
+            for q in (30, 690): c.poly([(q - 26, GY + 60), (q, GY - 20), (q + 26, GY + 60)], "#ff8a3b", 5)
+        if mode == "ayam":
+            for i in range(4):
+                ax = 1250 - (t * 900 + i * 330) % 1320; dk = max(0, 1 - abs(ax - 520) / 300); ayam(c, ax, GY + 40 - dk * 360, t * 12 + i * 2, 1.15)
+                for j in range(4): q = (t * 2 + j / 4 + i * .1) % 1; c.ell(ax - q * 90 + j * 14, GY - 60 - dk * 300 + q * 120, 8, 4, "#fffaf0", 2)
+        if mode not in ("diam", "muter"): debu(c, x - 150, GY + 34, t, 7)
+        mobil(c, x, y, t if mode not in ("diam",) else 0 * t, r, 1.12, m1, m2, mode not in ("diam", "parkir"))
+        if mode not in ("diam", "parkir"): garis_cepat(c, t, "#bfb4ff")
+        w = {"loncat": ("JLEB!", "#ffe14d"), "goyang": ("AAAAA!", "#ff9ad1"), "muter": ("WIIIING!", "#6fe3ff"), "parkir": ("CIIIT!", "#ffe14d")}.get(mode)
+        if w and t < 1.1: c.teks(360, 330, w[0], 88, w[1], 9, rot=7 * sin(t * 26))
+    elif nama == "panik":
+        hit = max(0, 1 - t / .5); c.kam(330, 650, 1.1 + .5 * ease(t / .35), .05 * sin(t * 26) * hit, sin(t * 60) * 20 * hit, 0); rumah(c, 200)
+        tokoh(c, "istri", 330, GY + 20 - abs(sin(t * 9)) * 60, t * 14, "joget", "takut", m, 1.25, .08 * sin(t * 16)); kecoa(c, 590 + 26 * sin(t * 5), GY + 10, t, .8, 0)
+    elif nama == "jagoan":
+        c.kam(350, 660, 1.0 + .35 * ease(k), -.03 * sin(t * 2), 0, 0); rumah(c, 420 + 30 * t)
+        for i in range(14): a = i / 14 * 2 * pi + t * .7; c.poly([(330 + 210 * cos(a), 650 + 210 * sin(a)), (330 + 900 * cos(a - .07), 650 + 900 * sin(a - .07)), (330 + 900 * cos(a + .07), 650 + 900 * sin(a + .07))], "#ffe9a8")
+        tokoh(c, "istri", 120, GY + 16, t * 12, "diam", "takut", 0, .95, .1 * sin(t * 14)); tokoh(c, "gue", 350, GY + 20 + 60 * (1 - ease(t / .3)), t * 4, "diam", "senang" if m < .1 else "marah", m, 1.3, .03 * sin(t * 6), 1, "sandal", ((-62, -120), (70, -270 + 10 * sin(t * 8))))
+    elif nama == "terbang":
+        c.kam(360, 640, 1.0 + .1 * sin(t * 3), .1 * sin(t * 4), 0, 0); rumah(c, 600 + 200 * t); a = t * 5.5
+        x, y = 380 + 210 * cos(a), 560 + 120 * sin(a * 2); tokoh(c, "gue", 330, GY + 24, t * 14, "diam", "takut", m, 1.15, .12 * sin(t * 13), 1 if x > 330 else -1, None, ((-70, -230 + 20 * sin(t * 20)), (72, -230 - 20 * sin(t * 20))))
+        for i in range(8): c.ell(380 + 210 * cos(a - i * .14), 560 + 120 * sin((a - i * .14) * 2) + 10, 10 - i, 10 - i, "#fff3d6")
+        kecoa(c, x, y, t, 1.5 + .5 * sin(a), .5 * cos(a * 2)); c.teks(360, 320, "NGEEEENG!", 82, "#ffe14d", 9, rot=8 * sin(t * 24))
+    elif nama.startswith("dikejar"):
+        off = t * v + 500; c.kam(360, 655 + 10 * sin(t * 12), 1.02 + .1 * sin(t * 2.3), .045 * sin(t * 4.4), -masuk, 0); lu = nama == "dikejar_gang"; (gang if lu else rumah)(c, off)
+        j = 50 * sin(t * 2.2)
+        if lu:
+            for i in range(3): ayam(c, 610 - i * 30 + 40 * sin(t * 3 + i), GY + 60 + i * 22, t * 13 + i, .9)
+        debu(c, 300, GY + 14, t); tokoh(c, "istri", 330 + j, GY + 12, t * 18, "lari", "takut", m if SIAPA[0] == "istri" else .6, .98, .2); tokoh(c, "gue", 540 - j * .6, GY + 16, t * 17, "lari", "takut", m if SIAPA[0] == "gue" else .6, .98, .2)
+        kecoa(c, 120 + 50 * sin(t * 3), 600 + 70 * sin(t * 6), t, 1.5, .15 * sin(t * 8)); garis_cepat(c, t, "#bfb4ff" if lu else "#fff3d6")
+    elif nama == "ayam_hero":
+        c.kam(400, 620, 1.05 + .3 * ease(t / .5), .05 * sin(t * 5), 0, 0); gang(c, 900 + 60 * t); u = min(1, t / .55); h = sin(u * pi * .62)
+        ax, ay = 40 + 330 * ease(u), GY + 40 - 330 * h + (180 * ease((t - .7) / .4) if t > .7 else 0)
+        for i in range(16): a = i / 16 * 2 * pi + t; c.poly([(430 + 130 * cos(a), 560 + 130 * sin(a)), (430 + 900 * cos(a - .05), 560 + 900 * sin(a - .05)), (430 + 900 * cos(a + .05), 560 + 900 * sin(a + .05))], "#ffb13b" if i % 2 else "#ff5f7a")
+        ayam(c, ax, ay + 60, t * 10, 2.5)
+        if t < .55: kecoa(c, 520, 560 + 20 * sin(t * 20), t, 1.4)
+        else:
+            c.teks(420, 330, "HAP!", 130, "#ffe14d", 10, rot=6 * sin(t * 26))
+            for i in range(10): a = i / 10 * 2 * pi; q = (t - .55) * 420; c.ell(500 + cos(a) * q, 570 + sin(a) * q + 200 * (t - .55) ** 2, 9, 9, "#8a4a24", 3)
+    elif nama == "satpam":
+        c.kam(360, 650, 1.05 + .06 * abs(sin(t * 6)), .035 * sin(t * 3), 0, 0); gang(c, 1200 + 90 * t, True)
+        tokoh(c, "gue", 150, GY + 34, t * 10, "joget", "senang", m, 1.0, .14 * sin(t * 5)); tokoh(c, "istri", 575, GY + 34, t * 10 + 1, "joget", "senang", 0, 1.0, -.14 * sin(t * 5), -1); ayam(c, 350, GY + 40, t * 9, 2.2)
+        hy = GY + 40 - abs(sin(t * 9)) * 75 - 212; c.poly([(372, hy + 14), (458, hy + 14), (450, hy - 22), (380, hy - 22)], "#23366b", 5); c.poly([(440, hy + 14), (490, hy + 20), (440, hy + 24)], "#16224f", 4); c.ell(414, hy - 4, 9, 9, "#ffe14d", 2)
     else:  # joget
-        c.kam(360, 650, 1.05 + .07 * abs(sin(t * 6)), .04 * sin(t * 3), 0, 0); gang(c, 3000 + 120 * t, True); gerobak(c, 360, GY - 40, t)
-        tokoh(c, "gue", 190, GY + 40, t * 10, "joget", "senang", m, 1.05, .16 * sin(t * 5), 1, "martabak"); tokoh(c, "istri", 535, GY + 40, t * 10 + 1.2, "joget", "senang", 0, 1.05, -.16 * sin(t * 5), -1, "martabak")
+        c.kam(360, 650, 1.05 + .07 * abs(sin(t * 6)), .04 * sin(t * 3), 0, 0); gang(c, 3000 + 120 * t, True); mb = "martabak" if nama == "joget" else None
+        gerobak(c, 360, GY - 40, t) if mb else mobil(c, 360, GY - 50, 0, 0, .9, 0, 0, False, False)
+        tokoh(c, "gue", 190, GY + 40, t * 10, "joget", "senang", m, 1.05, .16 * sin(t * 5), 1, mb); tokoh(c, "istri", 535, GY + 40, t * 10 + 1.2, "joget", "senang", 0, 1.05, -.16 * sin(t * 5), -1, mb)
         for i in range(34):
             u = (t * acak(i, .35, .7) + acak(i + 7)) % 1; x = acak(i + 70, 0, W) + 40 * sin(t * 3 + i); y = -20 + u * 1000; q = putar(x, y, t * 6 + i, [(-9, -5), (9, -5), (9, 5), (-9, 5)]); c.d.polygon([(a * S, b * S) for a, b in q], fill=("#ffe14d", "#ff5f7a", "#6fe3ff", "#7dff9a")[i % 4])
     return c
@@ -428,6 +520,7 @@ def render(path, out):
 
 def bingkai(ce, a, t, d, e, awal):
     i = int((t - .06) * FPS); m = e[i] if 0 <= i < len(e) else 0
+    SIAPA[0] = a.get("siapa", "gue")
     c = shot(a["shot"], t, d, m)
     if awal:
         for j, b in enumerate(ce["judul_layar"]): c.teks(360, 190 + j * 84, b, (50, 74)[j], ("white", "#ffe14d")[j], 9, sk=ease((t + .15) / .25))

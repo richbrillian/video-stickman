@@ -1,0 +1,10 @@
+{"mesin":"aksi","judul":"Istri Gue Belajar Nyetir","judul_layar":["ISTRI GUE","BELAJAR NYETIR!"],"musik":"ceria","adegan":[
+{"shot":"mobil_diam","siapa":"istri","teks":"Tenang Mas, aku udah nonton tutorial!","kuning":["tutorial"],"emosi":[8,10]},
+{"shot":"mobil_loncat","siapa":"gue","teks":"Baru gas dikit, mobilnya langsung loncat!","kuning":["loncat"],"emosi":[16,10],"sfx":["bruk"]},
+{"shot":"mobil_ayam","siapa":"gue","teks":"Ayam minggir, tukang bakso minggir, polisi tidur aja sampai bangun!","kuning":["ayam","bangun"],"emosi":[18,10],"sfx":["wus"]},
+{"shot":"mobil_goyang","siapa":"istri","teks":"Mas! Remnya yang mana?!","kuning":["remnya"],"emosi":[14,20]},
+{"shot":"mobil_goyang","siapa":"gue","teks":"Yang tengah, sayang! Yang tengah!","kuning":["tengah"],"emosi":[20,20]},
+{"shot":"mobil_muter","siapa":"gue","teks":"Mobilnya malah muter kayak gasing!","kuning":["muter"],"emosi":[16,14],"sfx":["wus"]},
+{"shot":"mobil_parkir","siapa":"gue","teks":"Eh, berhentinya pas di parkiran. Lurus lagi!","kuning":["parkiran","lurus"],"emosi":[4,0],"sfx":["cit"]},
+{"shot":"mobil_diam","siapa":"istri","teks":"Tuh kan, aku jago!","kuning":["jago"],"emosi":[6,14],"sfx":["ding"]},
+{"shot":"joget_polos","siapa":"gue","teks":"Kaki gue masih gemeter sampai sekarang. Tag pasangan kamu yang baru belajar nyetir!","kuning":["gemeter","tag"],"emosi":[8,2],"jeda":0.7}]}
