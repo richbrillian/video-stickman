@@ -1,0 +1,13 @@
+{"mesin":"aksi","judul":"Gue Habisin Martabak Istri","judul_layar":["GUE HABISIN","MARTABAK ISTRI!"],"musik":"ceria",
+"adegan":[
+{"shot":"makan","siapa":"gue","teks":"Jam dua belas malam, gue habisin martabak istri gue.","kuning":["martabak"],"emosi":[6,-4]},
+{"shot":"ketahuan","siapa":"istri","teks":"Martabak aku mana?!","kuning":["mana"],"emosi":[14,18],"sfx":["bruk"],"jeda":0.3},
+{"shot":"lari_rumah","siapa":"gue","teks":"Waduh! Gue langsung lari keluar rumah!","kuning":["lari"],"emosi":[18,10],"sfx":["wus"]},
+{"shot":"lari_gang","siapa":"gue","teks":"Lewat gang, lewat ayam, lewat hajatan orang!","kuning":["ayam","hajatan"],"emosi":[18,10],"sfx":["wus"]},
+{"shot":"sandal","siapa":"gue","teks":"Sandalnya terbang, nyaris kena kepala gue!","kuning":["terbang"],"emosi":[8,8],"sfx":["wus"]},
+{"shot":"sepeda","siapa":"gue","teks":"Untung ada sepeda bocil, gue gowes sekencang-kencangnya!","kuning":["sepeda","bocil"],"emosi":[16,6],"sfx":["kring"]},
+{"shot":"odong","siapa":"gue","teks":"Eh, dia malah ngejar naik odong-odong!","kuning":["odong-odong"],"emosi":[14,12],"sfx":["bruk"]},
+{"shot":"rem","siapa":"gue","teks":"Gue nyerah, pas di depan tukang martabak.","kuning":["nyerah"],"emosi":[2,-6],"sfx":["cit"]},
+{"shot":"pesan","siapa":"istri","teks":"Nah, pas! Bang, martabaknya dua ya!","kuning":["dua"],"emosi":[6,12],"sfx":["ding"]},
+{"shot":"joget","siapa":"gue","teks":"Ternyata dia cuma pengen nambah. Tag pasangan kamu yang kayak gini!","kuning":["nambah","tag"],"emosi":[8,4],"sfx":["ding"],"jeda":0.7}
+]}

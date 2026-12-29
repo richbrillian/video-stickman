@@ -216,6 +216,10 @@ def main():
         out = os.path.join("video", nama + ".mp4")
         if os.path.exists(out) and not semua and not args:
             continue
+        if json.load(open(f, encoding="utf-8")).get("mesin") == "aksi":
+            import aksi
+            aksi.render(f, out)
+            continue
         render(f, out)
 
 
