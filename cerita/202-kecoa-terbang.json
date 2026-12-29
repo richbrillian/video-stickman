@@ -7,3 +7,4 @@
 {"shot":"dikejar_gang","siapa":"gue","teks":"Nggak jadi! Kamu aja yang lawan!","kuning":["kamu"],"emosi":[18,18]},
 {"shot":"ayam_hero","siapa":"gue","teks":"Untung ada ayam tetangga. Hap! Langsung ditelan!","kuning":["ayam","hap"],"emosi":[10,8],"sfx":["bruk"]},
 {"shot":"satpam","siapa":"gue","teks":"Sekarang ayamnya jadi satpam rumah kami. Tag pasangan kamu yang takut kecoa!","kuning":["satpam","tag"],"emosi":[8,4],"sfx":["ding"],"jeda":0.7}]}
+

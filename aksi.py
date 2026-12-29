@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Mesin kartun AKSI "Gue & Istri": gerak penuh (kejar-kejaran, kamera hidup), 2 suara edge-tts gratis.
 Dipakai bila cerita JSON berisi "mesin": "aksi". Tiap adegan: siapa (gue/istri), teks, shot, kuning (kata kuning)."""
-import json, math, os, random, subprocess, sys, tempfile, wave
+import json, math, os, random, subprocess, sys, tempfile, time, wave
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 import musik
@@ -451,11 +451,12 @@ def tts(teks, siapa, wav, tmp, i, emo=(0, 0)):
     voice = "id-ID-GadisNeural" if siapa == "istri" else "id-ID-ArdiNeural"
     mp3 = os.path.join(tmp, f"a{i}.mp3"); ok = False
     if os.environ.get("TTS_PALSU") != "1":
-        for _ in range(3):
+        for ke in range(6):
+            if ke: time.sleep(10 * ke)  # layanan suara kadang gangguan sesaat
             r = subprocess.run([sys.executable, "-m", "edge_tts", "--voice", voice, f"--rate={8 + emo[0]:+d}%", f"--pitch={emo[1]:+d}Hz", "--text", teks, "--write-media", mp3], capture_output=True, text=True)
-            ok = r.returncode == 0 and os.path.getsize(mp3) > 1000
+            ok = r.returncode == 0 and os.path.exists(mp3) and os.path.getsize(mp3) > 1000
             if ok: break
-        if not ok: raise SystemExit("Suara edge-tts gagal: " + r.stderr[-300:])
+        if not ok: raise RuntimeError("Suara edge-tts gagal: " + r.stderr[-300:])
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-af", "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse", "-ar", str(SR), "-ac", "1", wav], check=True)
         with wave.open(wav) as w: return np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
     n = int(max(1.2, len(teks.split()) * .34) * SR); return (np.sin(np.arange(n) / SR * 25) * .01).astype(np.float32)

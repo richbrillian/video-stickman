@@ -218,7 +218,10 @@ def main():
             continue
         if json.load(open(f, encoding="utf-8")).get("mesin") == "aksi":
             import aksi
-            aksi.render(f, out)
+            try:
+                aksi.render(f, out)
+            except Exception as e:  # satu cerita gagal tidak menghentikan yang lain
+                print("GAGAL", f, e)
             continue
         render(f, out)
 

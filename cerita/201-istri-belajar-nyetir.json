@@ -8,3 +8,4 @@
 {"shot":"mobil_parkir","siapa":"gue","teks":"Eh, berhentinya pas di parkiran. Lurus lagi!","kuning":["parkiran","lurus"],"emosi":[4,0],"sfx":["cit"]},
 {"shot":"mobil_diam","siapa":"istri","teks":"Tuh kan, aku jago!","kuning":["jago"],"emosi":[6,14],"sfx":["ding"]},
 {"shot":"joget_polos","siapa":"gue","teks":"Kaki gue masih gemeter sampai sekarang. Tag pasangan kamu yang baru belajar nyetir!","kuning":["gemeter","tag"],"emosi":[8,2],"jeda":0.7}]}
+
