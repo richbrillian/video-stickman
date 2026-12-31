@@ -1,0 +1,53 @@
+{
+ "mesin": "aksi",
+ "judul": "suara buku",
+ "judul_layar": [
+  "SUARA",
+  "SAJA"
+ ],
+ "musik": "tanpa",
+ "adegan": [
+  {
+   "shot": "joget_polos",
+   "siapa": "gue",
+   "jeda": 1.5,
+   "teks": "Kenapa ada orang yang gampang didengar, sementara kita sering diabaikan? Ini ringkasan tentang kuasa, daya pikat, dan keahlian dari Robert Greene."
+  },
+  {
+   "shot": "joget_polos",
+   "siapa": "gue",
+   "jeda": 1.5,
+   "teks": "Isinya sembilan bab, dari mengendalikan diri, memikat orang, menguasai keahlian, sampai bertahan saat jatuh."
+  },
+  {
+   "shot": "joget_polos",
+   "siapa": "gue",
+   "jeda": 1.5,
+   "teks": "Bayangkan usiamu sudah hampir empat puluh tahun. Kamu sudah mencoba puluhan pekerjaan, tak satu pun bertahan, dan orang tuamu mulai cemas. Itulah keadaan Robert Greene, yang kelak dikenal sebagai penulis buku laris tentang kekuasaan dan strategi. Ia pernah jadi pekerja bangunan, bekerja di kantor detektif, memandu wisata, mengajar bahasa Inggris di Spanyol, sampai berurusan dengan dunia Holiwud."
+  },
+  {
+   "shot": "joget_polos",
+   "siapa": "gue",
+   "jeda": 1.5,
+   "teks": "Waktu itu ia merasa sangat terpuruk. Ia yakin mampu berbuat sesuatu yang besar, tetapi kepingan hidupnya seperti tak pernah menyatu. Lalu, dalam sebuah pekerjaan di Italia, seorang pria Belanda bertanya, kamu punya ide buku?"
+  },
+  {
+   "shot": "joget_polos",
+   "siapa": "gue",
+   "jeda": 1.5,
+   "teks": "Jawaban Greene tumpah begitu saja. Segala intrik dan manipulasi yang ia saksikan di tempat kerja keluar semua. Orang zaman sekarang memang tidak memakai wig seperti bangsawan dulu, katanya, tetapi permainannya sama saja. Orang menyembunyikan siapa dirinya dan saling berebut pengaruh."
+  },
+  {
+   "shot": "joget_polos",
+   "siapa": "gue",
+   "jeda": 1.5,
+   "teks": "Pria itu tertarik dan bersedia membiayai hidupnya sambil ia menulis separuh buku. Hasilnya adalah buku empat puluh delapan hukum kekuasaan, yang menurut Greene sudah terjual lebih dari dua juta eksemplar di Amerika. Pengalaman pahit yang tampak sia-sia itu ternyata bahan bakunya."
+  },
+  {
+   "shot": "joget_polos",
+   "siapa": "gue",
+   "jeda": 1.5,
+   "teks": "Mau baca sampai habis? Ketik mau di komentar. Kalau mau sekarang, lima ribu rupiah, pindai kris di layar."
+  }
+ ]
+}
