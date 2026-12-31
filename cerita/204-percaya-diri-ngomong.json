@@ -1,0 +1,21 @@
+{
+ "judul": "Percaya Diri Ngomong di Depan Orang",
+ "judul_layar": "Gugup ngomong di depan orang?",
+ "suara": "id-ID-ArdiNeural",
+ "musik": "ceria",
+ "tokoh": {
+  "Dika": {"jenis": "laki", "baju": "merah"},
+  "Nadia": {"jenis": "perempuan", "baju": "kuning", "rambut": "hitam"},
+  "Bayu": {"jenis": "laki", "baju": "biru"}
+ },
+ "adegan": [
+  {"teks": "Baru mau ngomong di depan orang, lutut Dika sudah gemetar duluan.", "latar": "kafe", "tokoh": [{"nama": "Dika", "aksi": "panik", "posisi": "tengah"}]},
+  {"teks": "Kata Pandji Pragiwaksono, masalah terbesarnya ada di kepala: takut dinilai.", "latar": "kafe", "tokoh": [{"nama": "Dika", "aksi": "sedih", "posisi": "tengah"}]},
+  {"teks": "Orang pasti menilai kita. Jadi tebak dulu, apa kira-kira dugaan mereka.", "latar": "kamar", "tokoh": [{"nama": "Dika", "aksi": "diam", "posisi": "tengah", "wajah": "datar"}]},
+  {"teks": "Takut dikira membosankan? Buka dengan hal lucu, patahkan dugaan itu.", "latar": "kafe", "efek": "bintang", "tokoh": [{"nama": "Dika", "aksi": "tertawa", "posisi": "kiri"}, {"nama": "Nadia", "aksi": "tertawa", "posisi": "kanan"}]},
+  {"teks": "Nggak usah meniru pembicara hebat. Kenali diri, pakai gaya bicaramu sendiri.", "latar": "taman", "tokoh": [{"nama": "Dika", "aksi": "jalan_masuk", "posisi": "tengah", "wajah": "senyum"}]},
+  {"teks": "Masih gugup? Cari satu orang yang merespons, lalu ngobrol dengannya dulu.", "latar": "kafe", "tokoh": [{"nama": "Dika", "aksi": "melambai", "posisi": "kiri"}, {"nama": "Nadia", "aksi": "melambai", "posisi": "kanan", "wajah": "senyum"}]},
+  {"teks": "Kalau kamu sudah nyaman, penonton biasanya ikut nyaman.", "latar": "senja", "tokoh": [{"nama": "Dika", "aksi": "tertawa", "posisi": "kiri"}, {"nama": "Nadia", "aksi": "tertawa", "posisi": "tengah"}, {"nama": "Bayu", "aksi": "tertawa", "posisi": "kanan"}]},
+  {"teks": "Kamu paling gugup ngomong di depan siapa? Tulis di komentar!", "latar": "taman", "tokoh": [{"nama": "Dika", "aksi": "melambai", "posisi": "tengah", "wajah": "senyum"}]}
+ ]
+}
