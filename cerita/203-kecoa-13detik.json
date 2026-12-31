@@ -1,0 +1,7 @@
+{"mesin":"aksi","judul":"Kecoa Terbang (13 detik)","judul_layar":["GUE BERANI, KECUALI","KECOA TERBANG!"],"musik":"ceria","adegan":[
+{"shot":"dikejar_rumah","siapa":"gue","teks":"Kecoanya bisa terbang!","kuning":["terbang"],"emosi":[18,24],"sfx":["wus"],"jeda":0.08},
+{"shot":"dikejar_gang","siapa":"istri","teks":"Mas, katanya jagoan!","kuning":["jagoan"],"emosi":[18,18],"jeda":0.08},
+{"shot":"terbang","siapa":"gue","teks":"Kamu aja yang lawan!","kuning":["kamu"],"emosi":[20,20],"jeda":0.08},
+{"shot":"ayam_hero","siapa":"gue","teks":"Hap! Ditelan ayam tetangga!","kuning":["hap","ayam"],"emosi":[14,10],"sfx":["bruk"],"jeda":0.12},
+{"shot":"satpam","siapa":"gue","teks":"Aman! Ayamnya gue angkat jadi satpam!","kuning":["satpam"],"emosi":[14,4],"sfx":["ding"],"jeda":0.12},
+{"shot":"panik","siapa":"istri","teks":"Maaas! Ada satu lagi!","kuning":["satu","lagi"],"emosi":[16,24],"sfx":["bruk"],"jeda":0.0}]}
