@@ -1,0 +1,53 @@
+{
+ "mesin": "aksi",
+ "judul": "suara buku",
+ "judul_layar": [
+  "SUARA",
+  "SAJA"
+ ],
+ "musik": "tanpa",
+ "adegan": [
+  {
+   "shot": "joget_polos",
+   "siapa": "gue",
+   "jeda": 1.5,
+   "teks": "Kenapa orang lupa sama jualanmu? Simak: Supaya Orang Ingat dan Membeli."
+  },
+  {
+   "shot": "joget_polos",
+   "siapa": "gue",
+   "jeda": 1.5,
+   "teks": "Isinya sembilan bab, ditambah bekal praktik."
+  },
+  {
+   "shot": "joget_polos",
+   "siapa": "gue",
+   "jeda": 1.5,
+   "teks": "Ada angka yang patut kamu hafal, yaitu tujuh, sebelas, empat. Menurut Daniel Priestley, pengusaha yang menjadi tamu acara ini, orang baru mengingatmu setelah bersamamu tujuh jam, lewat sebelas kali perjumpaan, di empat tempat berbeda. Ia menyebutnya hasil riset, tanpa merinci sumbernya."
+  },
+  {
+   "shot": "joget_polos",
+   "siapa": "gue",
+   "jeda": 1.5,
+   "teks": "Mengapa harus sebanyak itu? Ruang di kepala manusia untuk mengingat orang ternyata terbatas. Priestley mengutip angka Dunbar, perkiraan jumlah orang yang sanggup kita kenali. Kira-kira seratus lima puluh orang bisa kita ingat dengan baik, dan sekitar seribu lima ratus orang masih bisa kita cocokkan antara nama dan wajahnya."
+  },
+  {
+   "shot": "joget_polos",
+   "siapa": "gue",
+   "jeda": 1.5,
+   "teks": "Kabar baiknya, perjumpaan itu tidak harus tatap muka. Kita sering merasa kenal bintang film hanya karena berkali-kali menontonnya. Ini disebut hubungan parasosial, yaitu rasa akrab satu arah. Video, tulisan, dan rekaman suaramu bisa bekerja mengumpulkan jam-jam itu bahkan saat kamu sedang tidur."
+  },
+  {
+   "shot": "joget_polos",
+   "siapa": "gue",
+   "jeda": 1.5,
+   "teks": "Cobalah satu ujian sederhana darinya. Andai seseorang mengosongkan satu hari penuh untuk menelusuri semua karyamu di internet, cukupkah bahannya mengisi hari itu? Kata Priestley, kebanyakan orang menjawab tidak. Mereka yang bisa menjawab ya, menurutnya, biasanya membesarkan usaha jauh lebih cepat."
+  },
+  {
+   "shot": "joget_polos",
+   "siapa": "gue",
+   "jeda": 1.5,
+   "teks": "Mau baca sampai habis? Komentar mau. Atau scan kris, lima ribu rupiah."
+  }
+ ]
+}
